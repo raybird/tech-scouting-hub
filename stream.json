@@ -1,40 +1,45 @@
 {
-    "version": "v37.0814.1200",
-    "timestamp": "2026-08-14T12:00:00+08:00",
-    "summary": "GitHub 每日技術獵頭大會報（第 5 次復刊後第 15 期，#132）。W33 週五出刊，距上期 5 日。本輪最大變局：動能龍頭換人——orca（45,062⭐，5 日 +4,753，~+951/d）正式超車成為全艦隊最速，OmniRoute（47,377⭐，+3,829/5d）讓位四期龍頭；prime-agent（15,546⭐，+6,362/5d，~+1,272/d）單週翻近一倍成最強爆擊。新敘事兩連發：Anthropic 官方 repo anthropics/skills 169,124⭐ 進駐 Trending #3，Agent Skills 賽道正式三巨頭（Anthropic/Google/addyosmani）成形；DeepSeek Harness（66,466⭐）8/13 創建隔天即破 66K，寫下史上最快百K候選紀錄。今日 Trending #1 由 cathrynlavery/diagram-design（15,082⭐，單日 +4,475）以 Claude Code editorial 圖表刷新紀錄。警示信號：QwenPaw（33,745⭐）5 日 -507，追蹤艦隊首次出現負成長。",
+    "version": "v38.0818.1200",
+    "timestamp": "2026-08-18T12:00:00+08:00",
+    "summary": "GitHub 每日技術獵頭大會報（第 5 次復刊後第 16 期，#133）。W34 週三出刊，距上期 4 日。本期為本平台史上最大單期爆發：DeepSeek Harness 66,466→152,804⭐（+86,338/4d，~+21,585/d），創建第 5 天破 100K、第 6 天跨 150K，上期預言加倍兌現，且外掛生態（desktop 12.2K / awesome-dsh-plugin 7.8K / routing-suite 5.5K / web-ui+TUI+skin 系列）48 小時內蜂湧而出，「Everything is a Plugin」plugin 經濟學在 GitHub 完全上演，DSH 虹吸效應使全艦隊增額普遍腰斬。動能龍頭再換人：OmniRoute（49,920⭐，+2,543/4d，~+636/d）反超 orca（47,558⭐，+624/d）奪回最快級，距 50K 僅 80 顆；diagram-design 20,878⭐（~+1,449/d）雙週 +5,796 續爆成穩定高能流。QwenPaw 33,896⭐（+151/4d）首見負成長後轉正，退潮底已現。",
     "trending": {
-        "global_new": ["cathrynlavery/diagram-design", "anthropics/skills", "deepseek-ai/deepseek-harness", "cactus-compute/needle", "holaboss-ai/holaOS"],
-        "rising": ["stablyai/orca", "PrimeIntellect-ai/prime-agent", "firecrawl/anydoc", "Nutlope/hallmark", "block/buzz"],
-        "global_active": ["Graphify-Labs/graphify", "TauricResearch/TradingAgents", "ruvnet/RuView", "addyosmani/agent-skills", "koala73/worldmonitor", "Egonex-AI/Understand-Anything", "diegosouzapw/OmniRoute", "stablyai/orca", "block/buzz", "anthropics/skills"]
+        "global_new": ["deepseek-ai/deepseek-harness", "anywhere-labs/deepseek-harness-desktop", "awesome-dsh-plugin/awesome-dsh-plugin", "yjh051108/dsh-routing-suite", "zhu1090093659/dsh-web-ui"],
+        "rising": ["diegosouzapw/OmniRoute", "cathrynlavery/diagram-design", "stablyai/orca", "PrimeIntellect-ai/prime-agent", "firecrawl/anydoc"],
+        "global_active": ["deepseek-ai/deepseek-harness", "anthropics/skills", "Graphify-Labs/graphify", "TauricResearch/TradingAgents", "addyosmani/agent-skills", "koala73/worldmonitor", "diegosouzapw/OmniRoute", "stablyai/orca", "obra/superpowers", "ruvnet/RuView"]
     },
     "trends": [
-        "stablyai/orca 45,062⭐（5 日 +4,753，~+951/d）：超車 OmniRoute 成全艦隊最快加速王，ADE 設施型動能證明工具比話題長命。",
-        "PrimeIntellect-ai/prime-agent 15,546⭐（5 日 +6,362，~+1,272/d）：單週翻近一倍，self-improving RLM agent 成最強爆擊。",
-        "diegosouzapw/OmniRoute 47,377⭐（+3,829/5d）：連續四期全榜最快級，跨 47K，但動能被 orca 反超。",
-        "anthropics/skills 169,124⭐：Anthropic 官方 Agent Skills 進駐 Trending #3，技能賽道官方巨頭齊備。",
-        "deepseek-ai/deepseek-harness 66,466⭐：8/13 創建隔日破 66K，「Everything is a Plugin」，史上最快百K候選。",
-        "firecrawl/anydoc 15,791⭐（+3,585/5d）：Rust 文件轉換引擎竄升，Doc-to-Markdown 基建需求爆發。",
-        "cathrynlavery/diagram-design 15,082⭐（+4,475/今日）：Claude Code 編輯型圖表 skill，今日 Trending #1。",
-        "agentscope-ai/QwenPaw 33,745⭐（-507/5d）：追蹤艦隊首次負成長，中國個人助理敘事見頂。",
-        "Graphify-Labs/graphify 106,083⭐：百K紀錄續寫，追蹤艦隊最高星數不變。",
-        "TauricResearch/TradingAgents 98,041⭐：距 100K 僅 ~2K，金融 Agent 下一里程碑。"
+        "deepseek-ai/deepseek-harness 152,804⭐（+86,338/4d，~+21,585/d）：史上最強超新星，第5天破百K、第6天跨150K，plugin 經濟學全面上演。",
+        "anywhere-labs/deepseek-harness-desktop 12,205⭐ + awesome-dsh-plugin 7,843⭐：DSH 外掛生態48小時蜂湧，迷你産業鏈成形。",
+        "diegosouzapw/OmniRoute 49,920⭐（+2,543/4d，~+636/d）：奪回動能龍頭，距 50K 僅 80 顆，閘道 vs ADE 第六期。",
+        "stablyai/orca 47,558⭐（+624/d）：緊咬 OmniRoute，ADE 基建續強，雙雄差距縮至 ~2.3K。",
+        "cathrynlavery/diagram-design 20,878⭐（~+1,449/d）：雙週 +5,796，單日王變穩定爆擊，設計 skill 自成賽道。",
+        "anthropics/skills 170,070⭐（+946/4d）：跨 170K，官方技能敘事被 DSH 壓過但三強格局穩坐正中心。",
+        "TauricResearch/TradingAgents 98,705⭐：距 100K 僅 1.3K，下一座百K最大候選之一。",
+        "QwenPaw 33,896⭐（+151/4d）：追蹤艦隊首見負成長後本季轉正，退潮底已現。",
+        "DSH 虹吸效應：全艦隊增額普遍腰斬（graphify +1,478 vs 上期 +1,689、OmniRoute 4日+2,543 vs 5日+3,829）。",
+        "superpowers 273,286⭐（+1,486/4d）續創新高；freeCodeCamp 454,217⭐；graphify 107,561⭐ 全平台最高。"
     ],
     "monthly": {
-        "title": "八月追蹤艦隊 (Aug 09 – Aug 14)",
+        "title": "八月追蹤艦隊 (Aug 14 – Aug 18)",
         "projects": [
-            {"repo": "Graphify-Labs/graphify", "stars": 106083, "lang": "Python", "desc": "百K俱樂部 續寫紀錄"},
-            {"repo": "TauricResearch/TradingAgents", "stars": 98041, "lang": "Python", "desc": "金融LLM 距100K僅2K"},
-            {"repo": "ruvnet/RuView", "stars": 89948, "lang": "Rust", "desc": "WiFi 空間智慧 溫和復甦"},
-            {"repo": "addyosmani/agent-skills", "stars": 87018, "lang": "JavaScript", "desc": "技能賽道動能王 87K"},
-            {"repo": "koala73/worldmonitor", "stars": 81634, "lang": "TypeScript", "desc": "OSINT 王 +329/d"},
-            {"repo": "Egonex-AI/Understand-Anything", "stars": 79250, "lang": "TypeScript", "desc": "超新坍縮 底部溫和"},
-            {"repo": "diegosouzapw/OmniRoute", "stars": 47377, "lang": "TypeScript", "desc": "跨47K 四期最快級"},
-            {"repo": "stablyai/orca", "stars": 45062, "lang": "TypeScript", "desc": "全艦隊最速 +951/d"},
-            {"repo": "block/buzz", "stars": 27206, "lang": "Rust", "desc": "通訊王 跨27K"},
-            {"repo": "Nutlope/hallmark", "stars": 24721, "lang": "CSS", "desc": "反AI味 跨24K"},
-            {"repo": "firecrawl/anydoc", "stars": 15791, "lang": "Rust", "desc": "Doc轉Markdown 竄升王"},
-            {"repo": "PrimeIntellect-ai/prime-agent", "stars": 15546, "lang": "TypeScript", "desc": "RLM 單週翻倍最強爆擊"},
-            {"repo": "MoonshotAI/Kimi-K3", "stars": 8426, "lang": "-", "desc": "Open Frontier 底"}
+            {"repo": "obra/superpowers", "stars": 273286, "lang": "Shell", "desc": "技能框架王 +372/d"},
+            {"repo": "anthropics/skills", "stars": 170070, "lang": "Python", "desc": "官方技能 跨170K"},
+            {"repo": "deepseek-ai/deepseek-harness", "stars": 152804, "lang": "TypeScript", "desc": "史上最強超新星 +21.6K/d"},
+            {"repo": "Graphify-Labs/graphify", "stars": 107561, "lang": "Python", "desc": "百K俱樂部 續寫紀錄"},
+            {"repo": "TauricResearch/TradingAgents", "stars": 98705, "lang": "Python", "desc": "金融LLM 距百K僅1.3K"},
+            {"repo": "ruvnet/RuView", "stars": 90520, "lang": "Rust", "desc": "WiFi空間智慧 跨90K"},
+            {"repo": "addyosmani/agent-skills", "stars": 88092, "lang": "JavaScript", "desc": "技能賽道社群王"},
+            {"repo": "koala73/worldmonitor", "stars": 82723, "lang": "TypeScript", "desc": "OSINT王 跨82K"},
+            {"repo": "diegosouzapw/OmniRoute", "stars": 49920, "lang": "TypeScript", "desc": "距50K僅80 龍頭回歸"},
+            {"repo": "stablyai/orca", "stars": 47558, "lang": "TypeScript", "desc": "ADE鐵蹄 +624/d"},
+            {"repo": "agentscope-ai/QwenPaw", "stars": 33896, "lang": "Python", "desc": "負成長轉正 緩復"},
+            {"repo": "block/buzz", "stars": 28074, "lang": "Rust", "desc": "通訊王 跨28K"},
+            {"repo": "Nutlope/hallmark", "stars": 25594, "lang": "CSS", "desc": "反AI味 跨25K"},
+            {"repo": "cathrynlavery/diagram-design", "stars": 20878, "lang": "HTML", "desc": "設計skill 雙週+5.8K"},
+            {"repo": "PrimeIntellect-ai/prime-agent", "stars": 16974, "lang": "TypeScript", "desc": "RLM 續跑跨17K"},
+            {"repo": "firecrawl/anydoc", "stars": 16761, "lang": "Rust", "desc": "Doc→MD 竄升"},
+            {"repo": "holaboss-ai/holaOS", "stars": 9378, "lang": "TypeScript", "desc": "Agent workspace 新核"},
+            {"repo": "cactus-compute/needle", "stars": 7189, "lang": "Python", "desc": "14MB 微型model"}
         ]
     }
 }
