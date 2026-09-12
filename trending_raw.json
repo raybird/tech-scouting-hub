@@ -1,52 +1,52 @@
-### 🚀 GitHub Trending (API Scan) - 2026/8/18 12:00 (CST)
+### 🚀 GitHub Trending (API Scan) - 2026/9/12 12:00 (CST)
 
-**W34 週三追蹤專案即時星數（GitHub API 直接查詢，對比 8/14 基線，4 日區間）：**
-1. **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ⭐ 152,804
-   DeepSeek Harness「Everything is a Plugin」。4 日 +86,338⭐（~+21,585/d）🔥 史上最強超新星，第 5 天破百K、第 6 天跨 150K。
-2. **[anthropics/skills](https://github.com/anthropics/skills)** ⭐ 170,070
-   Anthropic 官方 Agent Skills。4 日 +946⭐（~+237/d），跨 170K，官方技能敘事被 DSH 壓過。
-3. **[diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)** ⭐ 49,920
-   AI 閘道。4 日 +2,543⭐（~+636/d）🔥 奪回動能龍頭，距 50K 僅 80 顆。
-4. **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 47,558
-   多代理 ADE。4 日 +2,496⭐（~+624/d），緊咬 OmniRoute，跨 47.5K。
-5. **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** ⭐ 107,561
-   AI 知識圖譜。4 日 +1,478⭐（~+370/d），百K俱樂部續創新高，全平台最高星數不變。
-6. **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** ⭐ 98,705
-   金融LLM 多代理。4 日 +664⭐（~+166/d），距 100K 僅 ~1.3K。
-7. **[ruvnet/RuView](https://github.com/ruvnet/RuView)** ⭐ 90,520
-   WiFi 空間智慧。4 日 +572⭐（~+143/d），跨 90K，認定流。
-8. **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** ⭐ 88,092
-   Agent Skills 技能庫。4 日 +1,074⭐（~+269/d），跨 88K，社群技能王。
-9. **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** ⭐ 82,723
-   OSINT 儀表板。4 日 +1,089⭐（~+272/d），跨 82K，OSINT 王。
-10. **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** ⭐ 20,878
-    編輯型設計 skill。4 日 +5,796⭐（~+1,449/d）🔥 雙週爆擊，跨 20K 穩定高能流。
-11. **[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** ⭐ 16,974
-    self-improving RLM agent。4 日 +1,428⭐（~+357/d），跨 17K 續跑。
-12. **[firecrawl/anydoc](https://github.com/firecrawl/anydoc)** ⭐ 16,761
-    Rust 文件轉換引擎。4 日 +970⭐（~+243/d），Doc→Markdown 基建續飆。
-13. **[agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)** ⭐ 33,896
-    通義千問個人助理。4 日 +151⭐（~+38/d）↻ 首見負成長後轉正，退潮底已現。
-14. **[block/buzz](https://github.com/block/buzz)** ⭐ 28,074
-    Block 蜂巢通訊。4 日 +868⭐（~+217/d），跨 28K 通訊王。
-15. **[Nutlope/hallmark](https://github.com/Nutlope/hallmark)** ⭐ 25,594
-    反 AI 味設計工具。4 日 +873⭐（~+218/d），跨 25K 續強。
-16. **[MoonshotAI/Kimi-K3](https://github.com/MoonshotAI/Kimi-K3)** ⭐ 8,494
-    Open Frontier。4 日 +68⭐，貼地板。
-17. **[Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)** ⭐ 79,645
-    互動式知識圖譜。4 日 +395⭐（~+99/d），底部溫和。
+**W37 週六追蹤專案即時星數（GitHub REST API 查詢，對比 9/11 基線，1 日區間）：**
+1. **[obra/superpowers](https://github.com/obra/superpowers)** ⭐ 285,428
+   1 日 +629⭐，技能框架王逼 285K，動能回溫。
+2. **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ⭐ 220,720
+   1 日 +1,279⭐，超新星增速腰斬，進入成熟放緩期（仍全艦隊第一）。
+3. **[anthropics/skills](https://github.com/anthropics/skills)** ⭐ 175,873
+   1 日 +175⭐，官方技能穩在 175K。
+4. **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** ⭐ 117,041
+   1 日 +256⭐，百K俱樂部續新高但增額滑落。
+5. **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** ⭐ 104,706
+   1 日 +172⭐，破百K後轉平緩。
+6. **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** ⭐ 93,587
+   1 日 +164⭐，技能賽道社群王。
+7. **[ruvnet/RuView](https://github.com/ruvnet/RuView)** ⭐ 93,067
+   1 日 +60⭐，空間智慧敘事明顯退潮。
+8. **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** ⭐ 86,088
+   1 日 +82⭐，OSINT 王降溫。
+9. **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 66,880
+   1 日 +771⭐ 🔥 ADE 龍頭續鞏固，差距拉大至 1,940。
+10. **[diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)** ⭐ 64,940
+    1 日 +585⭐，AI 閘道跨 65K，持續被 orca 壓制。
+11. **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** ⭐ 38,543
+    1 日 +625⭐，設計 skill 續跑，但龍頭寶座被 archify 奪走。
+12. **[agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)** ⭐ 34,817
+    1 日 +55⭐，通義千問平緩。
+13. **[firecrawl/anydoc](https://github.com/firecrawl/anydoc)** ⭐ 21,197
+    1 日 +89⭐，Doc→MD 續穩。
+14. **[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** ⭐ 20,568
+    1 日 +55⭐，RLM 續跑。
 
-**本期新增觀察（DSH 外掛生態，2 日內創建）：**
-- **[anywhere-labs/deepseek-harness-desktop](https://github.com/anywhere-labs/deepseek-harness-desktop)** ⭐ 12,205
-  DSH 插件生態桌面端，「桌面本身也是插件」。
-- **[awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)** ⭐ 7,843
-  DSH 插件精選清單。
-- **[yjh051108/dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite)** ⭐ 5,521
-  injector + router-standard kit。
-- **[zhu1090093659/dsh-web-ui](https://github.com/zhu1090093659/dsh-web-ui)** ⭐ 4,227
-  DSH Web UI 插件與皮膚。
-- **[dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop)** ⭐ 2,413
-  TypeScript 反廢稿 lint 規則（低證據代碼拒絕）。
+**本週火熱新星（週增動能榜，越出追蹤艦隊）：**
+- **[tt-a1i/archify](https://github.com/tt-a1i/archify)** ⭐ 58,706
+  Agent skill 架構/流程/時序圖，自帶動畫與可驗證輸出。週增 +22,095⭐（~+3,157/d），圖表技能新王。
+- **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** ⭐ 44,490
+  「把 AI agent 變成 AI 科學家」技能庫，165 個經驗證技能，週增 +6,248⭐。
+- **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** ⭐ 31,375
+  GPT-Image2 提示詞引擎與案例庫，週增 +11,711⭐，Prompt as Code。
+- **[blader/humanizer](https://github.com/blader/humanizer)** ⭐ 46,988
+  去 AI 味寫作 Agent skill，單日 +748⭐。
+- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** ⭐ 82,297
+  字節開源長程 SuperAgent harness（研究/編碼/創作），週增 +7,380⭐。
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** ⭐ 49,051
+  Write HTML. Render video. 給 agent 用的 HTML→影片引擎。
+- **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** ⭐ 72,158
+  多玩家 swarm agent harness，GitHub staff 推薦。
+- **[yang0/handraw-style](https://github.com/yang0/handraw-style)** ⭐ 1,510
+  手繪風格編號畫廊與雙語提示詞 Skill，單日 +449⭐（+42%），長尾爆點。
 
 ---
-*資料由 GitHub REST API 直接查詢產出 · 覆蓋 24 個追蹤 repo + trending scan (2026-08-18)*
+*資料由 GitHub REST API 直接查詢產出 · 覆蓋 14 個追蹤 repo + 12 個新熱點掃描 (2026-09-12)*
