@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-size="medium">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>GitHub 技術獵頭大會報 - 2026-09-15 (#141)</title>
+    <style>
+        :root {
+            --primary: #3fb950;
+            --bg: #0d1117;
+            --card-bg: #161b22;
+            --text: #c9d1d9;
+            --border: #30363d;
+        }
+        html[data-size="small"] { font-size: 14px; }
+        html[data-size="medium"] { font-size: 16px; }
+        html[data-size="large"] { font-size: 18px; }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, system-ui, sans-serif;
+            margin: 0; padding: 1.5rem; line-height: 1.6;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+        header {
+            border-bottom: 1px solid var(--border); padding-bottom: 1rem; margin-bottom: 2rem;
+            display: flex; justify-content: space-between; align-items: baseline;
+        }
+        h1 { color: var(--primary); font-size: 1.2rem; margin: 0; text-transform: uppercase; letter-spacing: 2px; }
+
+        .trending-card {
+            background: var(--card-bg); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 1.5rem;
+            transition: 0.3s;
+        }
+        .trending-card:hover { border-color: var(--primary); }
+        .repo-name { font-size: 1.1rem; font-weight: 800; color: #58a6ff; text-decoration: none; display: block; margin-bottom: 5px; }
+        .repo-desc { font-size: 0.9rem; color: #8b949e; margin-bottom: 10px; }
+        .repo-meta { font-size: 0.75rem; color: #f0883e; font-weight: 700; }
+        .tag { display: inline-block; background: #1f2d3d; color: #58a6ff; font-size: 0.7rem; padding: 2px 8px; border-radius: 10px; margin-right: 5px; }
+        .delta-pos { color: #3fb950; font-weight: 700; }
+        .delta-fire { color: #f0883e; font-weight: 700; }
+        .delta-mega { color: #ff6b35; font-weight: 700; }
+        .delta-neg { color: #f85149; font-weight: 700; }
+
+        .analysis-section { margin-top: 3rem; border-top: 2px solid var(--border); padding-top: 2rem; }
+        .analysis-title { color: var(--primary); font-size: 1rem; font-weight: 800; margin-bottom: 1rem; text-transform: uppercase; }
+        .analysis-content { font-size: 0.95rem; line-height: 1.8; color: #aaa; }
+
+        .monthly-section { margin-top: 2rem; border-top: 1px solid var(--border); padding-top: 1.5rem; }
+        .monthly-title { color: #f0883e; font-size: 0.9rem; font-weight: 800; margin-bottom: 0.8rem; text-transform: uppercase; }
+        .monthly-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+        .monthly-item { background: var(--card-bg); padding: 0.8rem; border-radius: 6px; border: 1px solid var(--border); font-size: 0.8rem; }
+        .monthly-item .stars { color: #f0883e; font-weight: 700; }
+
+        .archives-link { margin-top: 2rem; text-align: center; }
+        .archives-link a { color: #58a6ff; font-size: 0.85rem; }
+
+        footer { text-align: center; color: #444; font-size: 0.75rem; margin-top: 5rem; }
+        .fresh-badge { background: #3fb950; color: #0d1117; font-size: 0.6rem; padding: 1px 6px; border-radius: 8px; font-weight: 800; margin-left: 5px; }
+        .milestone { background: #f0883e; color: #0d1117; font-size: 0.6rem; padding: 1px 6px; border-radius: 8px; font-weight: 800; margin-left: 5px; }
+        .fire-badge { background: #ff6b35; color: #fff; font-size: 0.6rem; padding: 1px 6px; border-radius: 8px; font-weight: 800; margin-left: 5px; }
+        .mega-badge { background: #ff0040; color: #fff; font-size: 0.6rem; padding: 1px 6px; border-radius: 8px; font-weight: 800; margin-left: 5px; }
+        .corp-badge { background: #6e40c9; color: #fff; font-size: 0.6rem; padding: 1px 6px; border-radius: 8px; font-weight: 800; margin-left: 5px; }
+        .cool-badge { background: #57606a; color: #fff; font-size: 0.6rem; padding: 1px 6px; border-radius: 8px; font-weight: 800; margin-left: 5px; }
+        .warn-badge { background: #f85149; color: #fff; font-size: 0.6rem; padding: 1px 6px; border-radius: 8px; font-weight: 800; margin-left: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TECH SCOUTING</h1>
+            <div style="font-size: 0.75rem; color: #666;">v40.0915.1200 | 2026-09-15 12:00 (CST) · #141 · W38 週二</div>
+        </header>
+
+        <div class="trending-list">
+            <div class="trending-card">
+                <a href="https://github.com/tt-a1i/archify" class="repo-name">tt-a1i/archify <span class="fresh-badge">SUPERNOVA</span><span class="fire-badge">🔥 重回全艦最速 +1,441/d</span></a>
+                <p class="repo-desc">61,059→62,500⭐（+1,441/d）。破 62K，單日增量全艦隊第一。上期「降擋續航」判斷被今日數據打破——火箭重新全檔噴射，對 diagram-design（39,886）差距再擴至 22.6K，圖表技能賽道已無懸念。</p>
+                <div class="repo-meta"><span class="tag">Agent Skills</span><span class="tag">Diagram</span><span class="tag">JavaScript</span>⭐ 62,500 <span class="delta-fire">+1,441/d</span></div>
+            </div>
+            <div class="trending-card">
+                <a href="https://github.com/deepseek-ai/deepseek-harness" class="repo-name">deepseek-ai/deepseek-harness <span class="fresh-badge">SUPERNOVA</span><span class="mega-badge">🔥 高原假說破功</span></a>
+                <p class="repo-desc">222,859→224,270⭐（+1,411/d）。224K 續創新高。上期標註「成熟高原 +1,070/d」，今日直接二次加速到 +1,411/d，單日絕對增量與 archify 並列全艦雙引擎。plugin 生態擴張帶動增速重回高位，「誰在高原上站得穩」敘事今日被數據打臉。</p>
+                <div class="repo-meta"><span class="tag">Coding Agent</span><span class="tag">Plugin</span><span class="tag">TypeScript</span>⭐ 224,270 <span class="delta-fire">+1,411/d</span></div>
+            </div>
+            <div class="trending-card">
+                <a href="https://github.com/stablyai/orca" class="repo-name">stablyai/orca <span class="fire-badge">🔥 ADE 龍頭 +916/d</span></a>
+                <p class="repo-desc">67,950→68,866⭐（+916/d）。破 68K，對 OmniRoute 差距由 2,156 再擴至 2,628，連續四期 ADE 壓制閘道。距 70K 僅 1,134 顆，若維持今日速率約 1.2 日達標，「誰先破 70K」之爭轉為 orca 獨走。</p>
+                <div class="repo-meta"><span class="tag">ADE</span><span class="tag">Multi-Agent</span><span class="tag">TypeScript</span>⭐ 68,866 <span class="delta-fire">+916/d</span></div>
+            </div>
+            <div class="trending-card">
+                <a href="https://github.com/TauricResearch/TradingAgents" class="repo-name">TauricResearch/TradingAgents <span class="milestone">106K★</span></a>
+                <p class="repo-desc">105,452→106,267⭐（+815/d）。破 106K，單日增量躍進全艦前四。金融多智能體框架不再只是「回溫」，連續二期放大，是脫離破百K沉悶期的最明確訊號。</p>
+                <div class="repo-meta"><span class="tag">Finance</span><span class="tag">Python</span>⭐ 106,267 <span class="delta-pos">+815/d</span></div>
+            </div>
+            <div class="trending-card">
+                <a href="https://github.com/cathrynlavery/diagram-design" class="repo-name">cathrynlavery/diagram-design <span class="milestone">逼近 40K</span></a>
+                <p class="repo-desc">39,321→39,886⭐（+565/d）。設計 skill 續跑逼近 40K，全艦增量前五。值得注意的是 archify 的虹吸效應並未吞噬 diagram-design——「驗證型」與「編輯型」各自市場持續擴張。</p>
+                <div class="repo-meta"><span class="tag">Design</span><span class="tag">HTML</span>⭐ 39,886 <span class="delta-pos">+565/d</span></div>
+            </div>
+            <div class="trending-card">
+                <a href="https://github.com/obra/superpowers" class="repo-name">obra/superpowers <span class="milestone">286K★</span></a>
+                <p class="repo-desc">286,268→286,769⭐（+501/d）。技能框架王破 286K，動能回穩在日均 500 區間。仍是全 GitHub agent skill 賽道的絕對龍頭，但增速已被 archify 等工具型 skill 甩開。</p>
+                <div class="repo-meta"><span class="tag">Skills</span><span class="tag">Shell</span>⭐ 286,769 <span class="delta-pos">+501/d</span></div>
+            </div>
+            <div class="trending-card">
+                <a href="https://github.com/blader/humanizer" class="repo-name">blader/humanizer <span class="fire-badge">🔥 破 48K +475/d</span></a>
+                <p class="repo-desc">47,735→48,210⭐（+475/d）。住 AI 味寫作 Agent skill 破 48K，下一站 50K。全艦增量第七、垂直寫作賽道龍頭地位無可撼動，是「技能資產生態產業化」最典型代表。</p>
+                <div class="repo-meta"><span class="tag">Agent Skills</span><span class="tag">Writing</span><span class="tag">Python</span>⭐ 48,210 <span class="delta-fire">+475/d</span></div>
+            </div>
+            <div class="trending-card">
+                <a href="https://github.com/diegosouzapw/OmniRoute" class="repo-name">diegosouzapw/OmniRoute <span class="milestone">66K★</span></a>
+                <p class="repo-desc">65,794→66,238⭐（+444/d）。AI 閘道跨 66K 續爬，352 providers 飛輪仍穩，但連續四期單日增量落後 orca，差距 2,156→2,628。閘道 vs ADE 的基建之爭，orca 已掌握領先擴大趨勢。</p>
+                <div class="repo-meta"><span class="tag">AI Gateway</span><span class="tag">TypeScript</span>⭐ 66,238 <span class="delta-pos">+444/d</span></div>
+            </div>
+            <div class="trending-card">
+                <a href="https://github.com/heygen-com/hyperframes" class="repo-name">heygen-com/hyperframes <span class="milestone">🎉 50K 里程碑</span><span class="fire-badge">🔥 +408/d</span></a>
+                <p class="repo-desc">49,683→50,091⭐（+408/d）。Write HTML. Render video.——給 agent 用的 HTML→影片引擎正式突破 50K 里程碑。艦隊外最穩成長股的兌現，具備「工具型技能主流化」的代表意義。</p>
+                <div class="repo-meta"><span class="tag">Video</span><span class="tag">TypeScript</span>⭐ 50,091 <span class="delta-pos">+408/d</span></div>
+            </div>
+            <div class="trending-card">
+                <a href="https://github.com/ruvnet/RuView" class="repo-name">ruvnet/RuView <span class="cool-badge">脫離退潮名單</span></a>
+                <p class="repo-desc">93,542→93,926⭐（+384/d）。WiFi 空間智慧破 93K，單日增量回到全艦前十，正式脫離連日的退潮名單。Rust 基建類 repo 動能回穩。</p>
+                <div class="repo-meta"><span class="tag">Spatial</span><span class="tag">Rust</span>⭐ 93,926 <span class="delta-pos">+384/d</span></div>
+            </div>
+            <div class="trending-card">
+                <a href="https://github.com/Graphify-Labs/graphify" class="repo-name">Graphify-Labs/graphify <span class="cool-badge">負成長後強勢反彈</span></a>
+                <p class="repo-desc">116,491→116,786⭐（+295/d）。首見 -550 後一日即強勢反彈站回 116.8K。上期「百K俱樂部擠泡沫」誤判為趨勢——實為一次性 star 清理/校正，結構性流失假說不成立。知識圖譜龍頭短期無虞。</p>
+                <div class="repo-meta"><span class="tag">Knowledge Graph</span><span class="tag">Python</span>⭐ 116,786 <span class="delta-pos">+295/d</span></div>
+            </div>
+            <div class="trending-card">
+                <a href="https://github.com/bytedance/deer-flow" class="repo-name">bytedance/deer-flow <span class="warn-badge">⚠ 持續失速 +73/d</span></a>
+                <p class="repo-desc">82,383→82,456⭐（+73/d）。字節長程 SuperAgent harness 連續二日凍結在 +73/d 上下，完全退出增量地圖。超新星爆發→高原循環的最快冷卻示範，週均（~+1,054/d）的 1/14。</p>
+                <div class="repo-meta"><span class="tag">SuperAgent</span><span class="tag">Python</span>⭐ 82,456 <span class="delta-neg">+73/d</span></div>
+            </div>
+            <div class="trending-card">
+                <a href="https://github.com/rakanki911/DLSS5-Swapper" class="repo-name">rakanki911/DLSS5-Swapper <span class="fresh-badge">新秀逆勢加速 +384/d</span></a>
+                <p class="repo-desc">4,258→4,642⭐（+384/d）。一鍵安裝調校 DLSS5 遊戲模組，在超新星集體退潮中逆勢放量，單日增量打平 RuView、超越 QwenPaw 等百K大物。遊戲工具長尾賽道出現獨立脈動。</p>
+                <div class="repo-meta"><span class="tag">Gaming</span><span class="tag">JavaScript</span>⭐ 4,642 <span class="delta-fire">+384/d</span></div>
+            </div>
+        </div>
+
+        <div class="analysis-section">
+            <div class="analysis-title">今日技術獵頭深度規訓 (Scouting Insight)</div>
+            <div class="analysis-content">
+                <p><strong>deepseek-harness 高原假說破功（本期最大反轉）</strong> — 上期以 +1,070/d 判定「成熟高原」，今日直接 +1,411/d 二次加速、224.3K 創新高，單日絕對增量與 archify 並列全艦第一。plugin 生態（Everything is a Plugin）的擴張持續把增速推回高位。教訓：對現象級 repo，不要急著標「高原」，只有連續三期增速下修才成立。</p>
+                <p><strong>archify 重回全艦最速，圖表技能賽道格局完全定案</strong> — +1,441/d，62.5K 破 62K，對 diagram-design（39,886）差距擴至 22.6K。「驗證型/動畫型」進攻、「編輯型」防守（diagram-design 自身仍 +565/d 逼近 40K）——兩者並行擴張，雙寡頭格局成形，短中期無第三者。</p>
+                <p><strong>Graphify 反彈證明上期警訊是一次性校正</strong> — -550 → +295 一日回收。歷史首次負成長被證明為 star 清理/稽核，而非使用者流失。這也修正上一期的風險模型：「高星低動能資產」的負成長訊號需連續二期確認才能升級為結構性退潮。</p>
+                <p><strong>ADE vs 閘道之爭連續四期：orca 掌握獨走趨勢</strong> — +916 vs +444，差距 2,156→2,628 持續擴大，orca 距 70K 僅 1.1K。值得關注的是 RuView 脫離退潮名單（+384/d 重進前八），同為基建類卻走出與 OmniRoute 不同的回溫節奏。</p>
+                <p><strong>超新星退潮出現分化：不再是集體熄火，而是「選股自救」</strong> — deer-flow（+73/d）、worldmonitor（+78/d）、PRAXIST（+45/d 6,756）續冰的同時，DLSS5-Swapper（+384/d）、fastpotify（+169/d）、m3e-canvas（+260/d）逆勢放量。AI 敘事主軸已從「追新」轉為「看誰有獨立需求支撐」，工具型/娛樂型長尾勝出。</p>
+            </div>
+        </div>
+
+        <div class="monthly-section">
+            <div class="monthly-title">九月追蹤艦隊 (Sep 14 – Sep 15)</div>
+            <div class="monthly-grid">
+                <div class="monthly-item"><strong>superpowers</strong> <span class="stars">286,769⭐</span><br>技能框架王 破286K <span style="color:#444">· Shell</span></div>
+                <div class="monthly-item"><strong>deepseek-harness</strong> <span class="stars">224,270⭐</span><br>二次加速 224K新高 <span style="color:#444">· TypeScript</span></div>
+                <div class="monthly-item"><strong>anthropics/skills</strong> <span class="stars">176,346⭐</span><br>官方技能 穩176K <span style="color:#444">· Python</span></div>
+                <div class="monthly-item"><strong>graphify</strong> <span class="stars">116,786⭐</span><br>負成長後 強勢反彈 <span style="color:#444">· Python</span></div>
+                <div class="monthly-item"><strong>TradingAgents</strong> <span class="stars">106,267⭐</span><br>破106K 續放大 <span style="color:#444">· Python</span></div>
+                <div class="monthly-item"><strong>agent-skills</strong> <span class="stars">94,393⭐</span><br>技能賽道社群王 <span style="color:#444">· JavaScript</span></div>
+                <div class="monthly-item"><strong>RuView</strong> <span class="stars">93,926⭐</span><br>破93K 脫離退潮 <span style="color:#444">· Rust</span></div>
+                <div class="monthly-item"><strong>worldmonitor</strong> <span class="stars">86,282⭐</span><br>OSINT王 續退潮 <span style="color:#444">· TypeScript</span></div>
+                <div class="monthly-item"><strong>orca</strong> <span class="stars">68,866⭐</span><br>ADE龍頭 距70K一步 <span style="color:#444">· TypeScript</span></div>
+                <div class="monthly-item"><strong>OmniRoute</strong> <span class="stars">66,238⭐</span><br>AI閘道 續被壓制 <span style="color:#444">· TypeScript</span></div>
+                <div class="monthly-item"><strong>archify</strong> <span class="stars">62,500⭐</span><br>圖表技能王 全艦最速 <span style="color:#444">· JavaScript</span></div>
+                <div class="monthly-item"><strong>diagram-design</strong> <span class="stars">39,886⭐</span><br>設計skill 逼近40K <span style="color:#444">· HTML</span></div>
+                <div class="monthly-item"><strong>QwenPaw</strong> <span class="stars">34,948⭐</span><br>通義千問 平緩 <span style="color:#444">· TypeScript</span></div>
+                <div class="monthly-item"><strong>anydoc</strong> <span class="stars">21,486⭐</span><br>Doc→MD 續穩 <span style="color:#444">· Rust</span></div>
+                <div class="monthly-item"><strong>prime-agent</strong> <span class="stars">20,796⭐</span><br>RLM 續跑 <span style="color:#444">· TypeScript</span></div>
+                <div class="monthly-item"><strong>dashi-ppt-skill</strong> <span class="stars">8,202⭐</span><br>PPT技能 平緩 <span style="color:#444">· JavaScript</span></div>
+                <div class="monthly-item"><strong>m3e-canvas</strong> <span class="stars">6,811⭐</span><br>M3 Sketch 新秀續強 <span style="color:#444">· TypeScript</span></div>
+                <div class="monthly-item"><strong>human-atlas</strong> <span class="stars">3,449⭐</span><br>3D解剖 續爬 <span style="color:#444">· TypeScript</span></div>
+            </div>
+        </div>
+
+        <div class="archives-link">
+            <a href="archives/index.html">📂 查看歷史存檔</a>
+        </div>
+
+        <footer>
+            <p>Generated by TeleNexus Tech Scouting · v40.0915.1200 · #141</p>
+            <p>Data source: GitHub REST API + GitHub trending (2026-09-15)</p>
+        </footer>
+    </div>
+</body>
+</html>

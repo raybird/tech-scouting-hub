@@ -1,63 +1,63 @@
-### 🚀 GitHub Trending (API Scan) - 2026/9/14 12:00 (CST)
+### 🚀 GitHub Trending (API Scan) - 2026/9/15 12:00 (CST)
 
-**W38 週一追蹤專案即時星數（GitHub REST API 查詢，對比 9/12 基線，2 日區間、9/13 缺期）：**
-1. **[obra/superpowers](https://github.com/obra/superpowers)** ⭐ 286,268
-   2 日 +840⭐（~+420/d），技能框架王突破 286K，動能回穩。
-2. **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ⭐ 222,859
-   2 日 +2,139⭐（~+1,070/d），223K 續創新高，絕對增量仍全艦隊第一。
-3. **[anthropics/skills](https://github.com/anthropics/skills)** ⭐ 176,161
-   2 日 +288⭐，官方技能穩在 176K。
-4. **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** ⭐ 116,491
-   2 日 **-550⭐**，百K俱樂部首見負成長，泡沫校正訊號。
-5. **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** ⭐ 105,452
-   2 日 +746⭐（~+373/d），金融多智能體回溫破 105K。
-6. **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** ⭐ 94,083
-   2 日 +496⭐，技能賽道社群王往 94K 推進。
-7. **[ruvnet/RuView](https://github.com/ruvnet/RuView)** ⭐ 93,542
-   2 日 +475⭐（~+238/d），空間智慧微回溫仍在日均線下方。
-8. **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** ⭐ 86,204
-   2 日 +116⭐（~+58/d），OSINT 王續處低動能。
-9. **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 67,950
-   2 日 +1,070⭐（~+535/d）🔥 ADE 龍頭續推，對 OmniRoute 差距擴至 2,156。
-10. **[diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)** ⭐ 65,794
-    2 日 +854⭐（~+427/d），AI 閘道跨 65K 續爬，仍被 orca 壓制。
-11. **[tt-a1i/archify](https://github.com/tt-a1i/archify)** ⭐ 61,059
-    2 日 +2,353⭐（~+1,177/d）🔥 火箭降擋續航，差距拉開到 21.7K。
-12. **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** ⭐ 39,321
-    2 日 +778⭐（~+389/d），設計 skill 續跑，逼近 39.5K。
-13. **[agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)** ⭐ 34,912
-    2 日 +95⭐，通義千問平緩。
-14. **[firecrawl/anydoc](https://github.com/firecrawl/anydoc)** ⭐ 21,387
-    2 日 +190⭐，Doc→MD 續穩。
-15. **[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** ⭐ 20,694
-    2 日 +126⭐，RLM 續跑。
-16. **[lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas)** ⭐ 6,551
-    2 日 +375⭐，M3 Sketch 新秀動能未衰。
+**W38 週二追蹤專案即時星數（GitHub REST API 查詢，對比 9/14 基線，1 日區間）：**
+1. **[obra/superpowers](https://github.com/obra/superpowers)** ⭐ 286,769
+   1 日 +501⭐，技能框架王破 286K，動能回穩於日均 500。
+2. **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ⭐ 224,270
+   1 日 +1,411⭐，二次加速 224K 新高，高原假說破功，與 archify 並列雙引擎。
+3. **[anthropics/skills](https://github.com/anthropics/skills)** ⭐ 176,346
+   1 日 +185⭐，官方技能穩在 176K。
+4. **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** ⭐ 116,786
+   1 日 +295⭐，首見負成長 (-550) 後一日強勢反彈，上期警訊判定為一次性校正。
+5. **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** ⭐ 106,267
+   1 日 +815⭐，破 106K，金融多智能體續回溫，單日增量全艦前四。
+6. **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** ⭐ 94,393
+   1 日 +310⭐，技能賽道社群王續推進。
+7. **[ruvnet/RuView](https://github.com/ruvnet/RuView)** ⭐ 93,926
+   1 日 +384⭐，破 93K，脫離退潮名單，空間智慧回溫。
+8. **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** ⭐ 86,282
+   1 日 +78⭐，OSINT 王續處低動能。
+9. **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 68,866
+   1 日 +916⭐ 🔥 破 68K，連續四期壓制 OmniRoute，距 70K 僅 1,134 顆。
+10. **[diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)** ⭐ 66,238
+    1 日 +444⭐，跨 66K 續爬，差距微擴至 2,628。
+11. **[tt-a1i/archify](https://github.com/tt-a1i/archify)** ⭐ 62,500
+    1 日 +1,441⭐ 🔥 破 62K 重回全艦最速，對 diagram-design 差距擴至 22.6K。
+12. **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** ⭐ 39,886
+    1 日 +565⭐，設計 skill 逼近 40K，未被 archify 虹吸。
+13. **[agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)** ⭐ 34,948
+    1 日 +36⭐，通義千問平緩。
+14. **[firecrawl/anydoc](https://github.com/firecrawl/anydoc)** ⭐ 21,486
+    1 日 +99⭐，Doc→MD 續穩。
+15. **[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** ⭐ 20,796
+    1 日 +102⭐，RLM 續跑。
+16. **[lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas)** ⭐ 6,811
+    1 日 +260⭐，M3 Sketch 新秀持續強勢。
+17. **[ashemag/human-atlas](https://github.com/ashemag/human-atlas)** ⭐ 3,449
+    1 日 +91⭐，3D 解剖續爬。
 
 **本週火熱新星／觀察名單（動能榜，越出追蹤艦隊）：**
-- **[tt-a1i/archify](https://github.com/tt-a1i/archify)** ⭐ 61,059
-  Agent skill 架構/流程/時序圖，自帶動畫與可驗證輸出。2 日 +2,353⭐（~+1,177/d），圖表技能王座穩固。
-- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** ⭐ 49,683
-  Write HTML. Render video. 給 agent 用的 HTML→影片引擎，2 日 +632⭐，逼近 50K。
-- **[blader/humanizer](https://github.com/blader/humanizer)** ⭐ 47,735
-  去 AI 味寫作 Agent skill，2 日 +747⭐（~+374/d），逼近 48K。
-- **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** ⭐ 44,787
-  「把 AI agent 變成 AI 科學家」技能庫，2 日 +297⭐，垂直化續航。
-- **[THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** ⭐ 36,540
-  清華開放式多智能體互動教室，單擊即得沉浸式多智能體學習體驗。
-- **[openai/skills](https://github.com/openai/skills)** ⭐ 27,115
-  OpenAI 官方 Codex Skills Catalog 首次進觀察名單（27.1K）。
-- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** ⭐ 82,383
-  字節長程 SuperAgent harness，2 日僅 +86⭐（~+43/d），動能崩至週均 1/20。
-- **[yang0/handraw-style](https://github.com/yang0/handraw-style)** ⭐ 1,680
-  手繪風格編號畫廊與雙語提示詞 Skill，2 日 +170⭐（~+85/d），長尾續爆但降溫。
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** ⭐ 50,091
+  Write HTML. Render video. 給 agent 用的 HTML→影片引擎正式突破 50K 里程碑（+408/d）。
+- **[blader/humanizer](https://github.com/blader/humanizer)** ⭐ 48,210
+  去 AI 味寫作 Agent skill，+475/d 破 48K，下一站 50K。
+- **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** ⭐ 44,951
+  「把 AI agent 變成 AI 科學家」技能庫，+164/d，垂直化續航。
+- **[THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** ⭐ 36,896
+  清華開放式多智能體互動教室，+356/d 加速，教育垂直續熱。
+- **[openai/skills](https://github.com/openai/skills)** ⭐ 27,208
+  OpenAI 官方 Codex Skills Catalog，+93/d 續爬。
+- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** ⭐ 82,456
+  字節長程 SuperAgent harness，+73/d 連續二日冰凍，超新星最快冷卻範例。
+- **[yang0/handraw-style](https://github.com/yang0/handraw-style)** ⭐ 1,776
+  手繪風格編號畫廊與雙語提示詞 Skill，+96/d，長尾續爆後降溫。
 
 **掃描新爆點（created>8/15 高星新創，尚未入艦隊）：**
-- **[sapientinc/PRAXIST](https://github.com/sapientinc/PRAXIST)** ⭐ 6,711 — 自主科研系統，可量測、可執行研究。
-- **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** ⭐ 4,860 — 開源 AI 同事，各有瀏覽器/檔案/工具。
-- **[rakanki911/DLSS5-Swapper](https://github.com/rakanki911/DLSS5-Swapper)** ⭐ 4,258 — 一鍵安裝調校 DLSS5 遊戲模組。
-- **[XiaoDuoYa/codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt)** ⭐ 4,211 — ChatGPT 規劃 + Codex 執行的混血 harness。
-- **[crmne/fastpotify](https://github.com/crmne/fastpotify)** ⭐ 3,900 — Rust 原生 Spotify 客戶端。
+- **[rakanki911/DLSS5-Swapper](https://github.com/rakanki911/DLSS5-Swapper)** ⭐ 4,642 — 一鍵安裝調校 DLSS5 遊戲模組，+384/d 逆勢放量（全艦前十水準）。
+- **[XiaoDuoYa/codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt)** ⭐ 4,318 — ChatGPT 規劃 + Codex 執行的混血 harness，+107/d。
+- **[crmne/fastpotify](https://github.com/crmne/fastpotify)** ⭐ 4,069 — Rust 原生 Spotify 客戶端，+169/d 續爬。
+- **[sapientinc/PRAXIST](https://github.com/sapientinc/PRAXIST)** ⭐ 6,756 — 自主科研系統，+45/d 冷卻。
+- **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** ⭐ 4,898 — 開源 AI 同事（每人一台電腦），+38/d 平緩。
 
 ---
-*資料由 GitHub REST API 直接查詢產出 · 覆蓋 27 個追蹤 repo + 新爆點掃描 (2026-09-14)*
+*資料由 GitHub REST API 直接查詢產出 · 覆蓋 30 個追蹤 repo + 觀察/新爆點掃描 (2026-09-15)*
