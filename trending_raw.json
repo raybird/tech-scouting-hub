@@ -1,63 +1,101 @@
-### 🚀 GitHub Trending (API Scan) - 2026/9/15 12:00 (CST)
+### 🚀 GitHub Trending (API Scan) - 2026-11-14 12:00 (CST)
 
-**W38 週二追蹤專案即時星數（GitHub REST API 查詢，對比 9/14 基線，1 日區間）：**
-1. **[obra/superpowers](https://github.com/obra/superpowers)** ⭐ 286,769
-   1 日 +501⭐，技能框架王破 286K，動能回穩於日均 500。
-2. **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ⭐ 224,270
-   1 日 +1,411⭐，二次加速 224K 新高，高原假說破功，與 archify 並列雙引擎。
-3. **[anthropics/skills](https://github.com/anthropics/skills)** ⭐ 176,346
-   1 日 +185⭐，官方技能穩在 176K。
-4. **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** ⭐ 116,786
-   1 日 +295⭐，首見負成長 (-550) 後一日強勢反彈，上期警訊判定為一次性校正。
-5. **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** ⭐ 106,267
-   1 日 +815⭐，破 106K，金融多智能體續回溫，單日增量全艦前四。
-6. **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** ⭐ 94,393
-   1 日 +310⭐，技能賽道社群王續推進。
-7. **[ruvnet/RuView](https://github.com/ruvnet/RuView)** ⭐ 93,926
-   1 日 +384⭐，破 93K，脫離退潮名單，空間智慧回溫。
-8. **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** ⭐ 86,282
-   1 日 +78⭐，OSINT 王續處低動能。
-9. **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 68,866
-   1 日 +916⭐ 🔥 破 68K，連續四期壓制 OmniRoute，距 70K 僅 1,134 顆。
-10. **[diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)** ⭐ 66,238
-    1 日 +444⭐，跨 66K 續爬，差距微擴至 2,628。
-11. **[tt-a1i/archify](https://github.com/tt-a1i/archify)** ⭐ 62,500
-    1 日 +1,441⭐ 🔥 破 62K 重回全艦最速，對 diagram-design 差距擴至 22.6K。
-12. **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** ⭐ 39,886
-    1 日 +565⭐，設計 skill 逼近 40K，未被 archify 虹吸。
-13. **[agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)** ⭐ 34,948
-    1 日 +36⭐，通義千問平緩。
-14. **[firecrawl/anydoc](https://github.com/firecrawl/anydoc)** ⭐ 21,486
-    1 日 +99⭐，Doc→MD 續穩。
-15. **[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** ⭐ 20,796
-    1 日 +102⭐，RLM 續跑。
-16. **[lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas)** ⭐ 6,811
-    1 日 +260⭐，M3 Sketch 新秀持續強勢。
-17. **[ashemag/human-atlas](https://github.com/ashemag/human-atlas)** ⭐ 3,449
-    1 日 +91⭐，3D 解剖續爬。
+**W46 週六 追蹤專案即時星數（GitHub REST API，對比 2026-10-03 基線，42 日區間）：**
 
-**本週火熱新星／觀察名單（動能榜，越出追蹤艦隊）：**
-- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** ⭐ 50,091
-  Write HTML. Render video. 給 agent 用的 HTML→影片引擎正式突破 50K 里程碑（+408/d）。
-- **[blader/humanizer](https://github.com/blader/humanizer)** ⭐ 48,210
-  去 AI 味寫作 Agent skill，+475/d 破 48K，下一站 50K。
-- **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** ⭐ 44,951
-  「把 AI agent 變成 AI 科學家」技能庫，+164/d，垂直化續航。
-- **[THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** ⭐ 36,896
-  清華開放式多智能體互動教室，+356/d 加速，教育垂直續熱。
-- **[openai/skills](https://github.com/openai/skills)** ⭐ 27,208
-  OpenAI 官方 Codex Skills Catalog，+93/d 續爬。
-- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** ⭐ 82,456
-  字節長程 SuperAgent harness，+73/d 連續二日冰凍，超新星最快冷卻範例。
-- **[yang0/handraw-style](https://github.com/yang0/handraw-style)** ⭐ 1,776
-  手繪風格編號畫廊與雙語提示詞 Skill，+96/d，長尾續爆後降溫。
+1. **[obra/superpowers](https://github.com/obra/superpowers)** ⭐ 317,289  
+   42 日 +22,771⭐（+542/d），294,518→317,289。
+2. **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ⭐ 280,606  
+   42 日 +38,167⭐（+909/d），242,439→280,606。
+3. **[anthropics/skills](https://github.com/anthropics/skills)** ⭐ 194,188  
+   42 日 +14,765⭐（+352/d），179,423→194,188。
+4. **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** ⭐ 147,337  
+   42 日 +23,977⭐（+571/d），123,360→147,337。
+5. **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 124,469  
+   42 日 +40,534⭐（+965/d），83,935→124,469。
+6. **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** ⭐ 122,480  
+   42 日 +12,933⭐（+308/d），109,547→122,480。
+7. **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** ⭐ 117,196  
+   42 日 +16,627⭐（+396/d），100,569→117,196。
+8. **[ruvnet/RuView](https://github.com/ruvnet/RuView)** ⭐ 104,246  
+   42 日 +8,212⭐（+196/d），96,034→104,246。
+9. **[tt-a1i/archify](https://github.com/tt-a1i/archify)** ⭐ 96,247  
+   42 日 +19,919⭐（+474/d），76,328→96,247。
+10. **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** ⭐ 90,609  
+   42 日 +2,931⭐（+70/d），87,678→90,609。
+11. **[diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)** ⭐ 87,203  
+   42 日 +14,790⭐（+352/d），72,413→87,203。
+12. **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** ⭐ 85,322  
+   42 日 +1,984⭐（+47/d），83,338→85,322。
+13. **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** ⭐ 83,999  
+   42 日 +28,038⭐（+668/d），55,961→83,999。
+14. **[blader/humanizer](https://github.com/blader/humanizer)** ⭐ 68,865  
+   42 日 +15,246⭐（+363/d），53,619→68,865。
+15. **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** ⭐ 66,911  
+   42 日 +23,790⭐（+566/d），43,121→66,911。
+16. **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** ⭐ 57,080  
+   42 日 +9,687⭐（+231/d），47,393→57,080。
+17. **[THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** ⭐ 43,485  
+   42 日 +3,648⭐（+87/d），39,837→43,485。
+18. **[agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)** ⭐ 37,716  
+   42 日 +2,302⭐（+55/d），35,414→37,716。
+19. **[openai/skills](https://github.com/openai/skills)** ⭐ 28,730  
+   42 日 +876⭐（+21/d），27,854→28,730。
+20. **[firecrawl/anydoc](https://github.com/firecrawl/anydoc)** ⭐ 23,537  
+   42 日 +1,088⭐（+26/d），22,449→23,537。
+21. **[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** ⭐ 22,691  
+   42 日 +1,197⭐（+28/d），21,494→22,691。
+22. **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** ⭐ 12,138  
+   42 日 +6,239⭐（+149/d），5,899→12,138。
+23. **[chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill)** ⭐ 10,672  
+   42 日 +1,603⭐（+38/d），9,069→10,672。
+24. **[lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas)** ⭐ 10,341  
+   42 日 +1,752⭐（+42/d），8,589→10,341。
+25. **[crmne/fastpotify](https://github.com/crmne/fastpotify)** ⭐ 10,306  
+   42 日 +5,380⭐（+128/d），4,926→10,306。
+26. **[XiaoDuoYa/codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt)** ⭐ 7,700  
+   42 日 +721⭐（+17/d），6,979→7,700。
+27. **[yang0/handraw-style](https://github.com/yang0/handraw-style)** ⭐ 7,620  
+   42 日 +3,609⭐（+86/d），4,011→7,620。
+28. **[sapientinc/PRAXIST](https://github.com/sapientinc/PRAXIST)** ⭐ 5,531  
+   42 日 +17⭐（+0/d），5,514→5,531。
+29. **[ashemag/human-atlas](https://github.com/ashemag/human-atlas)** ⭐ 4,550  
+   42 日 +529⭐（+13/d），4,021→4,550。
 
-**掃描新爆點（created>8/15 高星新創，尚未入艦隊）：**
-- **[rakanki911/DLSS5-Swapper](https://github.com/rakanki911/DLSS5-Swapper)** ⭐ 4,642 — 一鍵安裝調校 DLSS5 遊戲模組，+384/d 逆勢放量（全艦前十水準）。
-- **[XiaoDuoYa/codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt)** ⭐ 4,318 — ChatGPT 規劃 + Codex 執行的混血 harness，+107/d。
-- **[crmne/fastpotify](https://github.com/crmne/fastpotify)** ⭐ 4,069 — Rust 原生 Spotify 客戶端，+169/d 續爬。
-- **[sapientinc/PRAXIST](https://github.com/sapientinc/PRAXIST)** ⭐ 6,756 — 自主科研系統，+45/d 冷卻。
-- **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** ⭐ 4,898 — 開源 AI 同事（每人一台電腦），+38/d 平緩。
+**除籍：** rakanki911/DLSS5-Swapper（API 404，已下架/改名）
+
+
+### 🌱 本期新面孔（2026-10-03 後新爆點，依星數）
+
+1. **[Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)** ⭐ 57,472 · Python · created 2026-10-17  
+   Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+2. **[storytold/craft-anything](https://github.com/storytold/craft-anything)** ⭐ 31,580 · Rust · created 2026-10-31  
+   Craft Anything: understand how any software works, and craft your own.
+3. **[deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)** ⭐ 25,976 · Python · created 2026-10-16  
+   High-performance, large-scale inference framework for DeepSeek models.
+4. **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** ⭐ 23,038 · TypeScript · created 2026-10-31  
+   Towards a More Autonomous Agent System.
+5. **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** ⭐ 21,931 · Dart · created 2026-10-25  
+   DeepSeek Harness 裝進口袋：手機本機運行，也能遙控你的電腦。
+6. **[Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock)** ⭐ 19,261 · C · created 2026-10-18  
+   GeForce 跑 AI 只有半速？此專案為 20/30/40 系列解鎖，最高 2× FP16／BF16／TF32。
+7. **[heydamir/unslop](https://github.com/heydamir/unslop)** ⭐ 15,723 · JavaScript · created 2026-10-29  
+   A Claude skill that turns vibecoded, AI-looking UI into a designed interface.
+8. **[pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv)** ⭐ 11,697 · Kotlin · created 2026-10-20  
+   給國產電視的一塊乾淨桌面：tvOS 風格的開源 Android TV Launcher，無廣告。
+9. **[amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)** ⭐ 9,292 · TypeScript · created 2026-10-16  
+   Agent harness for learning difficult things.
+10. **[anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)** ⭐ 9,035 · Rust · created 2026-10-29  
+   The ultimate open-source, clean-room download manager, written from scratch in pure Rust.
+11. **[zortos293/Lichii](https://github.com/zortos293/Lichii)** ⭐ 9,008 · C++ · created 2026-10-31  
+   VERY experimental Nintendo Switch 2 emulator.
+12. **[l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)** ⭐ 8,925 · TypeScript · created 2026-10-21  
+   The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap in a fast native shell.
+13. **[wangzan101/Mika](https://github.com/wangzan101/Mika)** ⭐ 8,533 · Kotlin · created 2026-10-29  
+   An on-device AI agent for Android that operates apps and the web to get things done.
+14. **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** ⭐ 8,325 · — · created 2026-11-03  
+   Agent skills（金融量化機構 Jane Street 帳號下的技能庫）。
+15. **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** ⭐ 8,048 · Python · created 2026-10-29  
+   Reverse-engineer any video, shot by shot — filmed, AI-generated or coded — and how to remake it.
 
 ---
-*資料由 GitHub REST API 直接查詢產出 · 覆蓋 30 個追蹤 repo + 觀察/新爆點掃描 (2026-09-15)*
+*資料由 GitHub REST API + GitHub Trending 直接查詢產出 · 覆蓋 30 個追蹤 repo + 15 個新面孔*
