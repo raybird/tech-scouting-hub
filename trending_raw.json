@@ -1,101 +1,148 @@
-### 🚀 GitHub Trending (API Scan) - 2026-11-14 12:00 (CST)
+### 🚀 GitHub Trending (API Scan) - 2026-11-15 12:00 (CST)
 
-**W46 週六 追蹤專案即時星數（GitHub REST API，對比 2026-10-03 基線，42 日區間）：**
+**W46 週日 追蹤專案即時星數（GitHub REST API，單日對比 2026-11-14；括號為 43 日累計）：**
 
-1. **[obra/superpowers](https://github.com/obra/superpowers)** ⭐ 317,289  
-   42 日 +22,771⭐（+542/d），294,518→317,289。
-2. **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ⭐ 280,606  
-   42 日 +38,167⭐（+909/d），242,439→280,606。
-3. **[anthropics/skills](https://github.com/anthropics/skills)** ⭐ 194,188  
-   42 日 +14,765⭐（+352/d），179,423→194,188。
-4. **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** ⭐ 147,337  
-   42 日 +23,977⭐（+571/d），123,360→147,337。
-5. **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 124,469  
-   42 日 +40,534⭐（+965/d），83,935→124,469。
-6. **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** ⭐ 122,480  
-   42 日 +12,933⭐（+308/d），109,547→122,480。
-7. **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** ⭐ 117,196  
-   42 日 +16,627⭐（+396/d），100,569→117,196。
-8. **[ruvnet/RuView](https://github.com/ruvnet/RuView)** ⭐ 104,246  
-   42 日 +8,212⭐（+196/d），96,034→104,246。
-9. **[tt-a1i/archify](https://github.com/tt-a1i/archify)** ⭐ 96,247  
-   42 日 +19,919⭐（+474/d），76,328→96,247。
-10. **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** ⭐ 90,609  
-   42 日 +2,931⭐（+70/d），87,678→90,609。
-11. **[diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)** ⭐ 87,203  
-   42 日 +14,790⭐（+352/d），72,413→87,203。
-12. **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** ⭐ 85,322  
-   42 日 +1,984⭐（+47/d），83,338→85,322。
-13. **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** ⭐ 83,999  
-   42 日 +28,038⭐（+668/d），55,961→83,999。
-14. **[blader/humanizer](https://github.com/blader/humanizer)** ⭐ 68,865  
-   42 日 +15,246⭐（+363/d），53,619→68,865。
-15. **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** ⭐ 66,911  
-   42 日 +23,790⭐（+566/d），43,121→66,911。
-16. **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** ⭐ 57,080  
-   42 日 +9,687⭐（+231/d），47,393→57,080。
-17. **[THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** ⭐ 43,485  
-   42 日 +3,648⭐（+87/d），39,837→43,485。
-18. **[agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)** ⭐ 37,716  
-   42 日 +2,302⭐（+55/d），35,414→37,716。
-19. **[openai/skills](https://github.com/openai/skills)** ⭐ 28,730  
-   42 日 +876⭐（+21/d），27,854→28,730。
-20. **[firecrawl/anydoc](https://github.com/firecrawl/anydoc)** ⭐ 23,537  
-   42 日 +1,088⭐（+26/d），22,449→23,537。
-21. **[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** ⭐ 22,691  
-   42 日 +1,197⭐（+28/d），21,494→22,691。
-22. **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** ⭐ 12,138  
-   42 日 +6,239⭐（+149/d），5,899→12,138。
-23. **[chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill)** ⭐ 10,672  
-   42 日 +1,603⭐（+38/d），9,069→10,672。
-24. **[lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas)** ⭐ 10,341  
-   42 日 +1,752⭐（+42/d），8,589→10,341。
-25. **[crmne/fastpotify](https://github.com/crmne/fastpotify)** ⭐ 10,306  
-   42 日 +5,380⭐（+128/d），4,926→10,306。
-26. **[XiaoDuoYa/codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt)** ⭐ 7,700  
-   42 日 +721⭐（+17/d），6,979→7,700。
-27. **[yang0/handraw-style](https://github.com/yang0/handraw-style)** ⭐ 7,620  
-   42 日 +3,609⭐（+86/d），4,011→7,620。
-28. **[sapientinc/PRAXIST](https://github.com/sapientinc/PRAXIST)** ⭐ 5,531  
-   42 日 +17⭐（+0/d），5,514→5,531。
-29. **[ashemag/human-atlas](https://github.com/ashemag/human-atlas)** ⭐ 4,550  
-   42 日 +529⭐（+13/d），4,021→4,550。
+1. **[stablyai/orca](https://github.com/stablyai/orca)** ⭐ 125,147  
+   單日 +678⭐，43 日 +41,212⭐。
+2. **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ⭐ 281,169  
+   單日 +563⭐，43 日 +38,730⭐。
+3. **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** ⭐ 147,863  
+   單日 +526⭐，43 日 +24,503⭐。
+4. **[anthropics/skills](https://github.com/anthropics/skills)** ⭐ 194,685  
+   單日 +497⭐，43 日 +15,262⭐。
+5. **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** ⭐ 117,620  
+   單日 +424⭐，43 日 +17,051⭐。
+6. **[obra/superpowers](https://github.com/obra/superpowers)** ⭐ 317,688  
+   單日 +399⭐，43 日 +23,170⭐。
+7. **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** ⭐ 84,397  
+   單日 +398⭐，43 日 +28,436⭐。
+8. **[diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)** ⭐ 87,518  
+   單日 +315⭐，43 日 +15,105⭐。
+9. **[blader/humanizer](https://github.com/blader/humanizer)** ⭐ 69,169  
+   單日 +304⭐，43 日 +15,550⭐。
+10. **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** ⭐ 67,190  
+   單日 +279⭐，43 日 +24,069⭐。
+11. **[tt-a1i/archify](https://github.com/tt-a1i/archify)** ⭐ 96,483  
+   單日 +236⭐，43 日 +20,155⭐。
+12. **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** ⭐ 12,295  
+   單日 +157⭐，43 日 +6,396⭐。
+13. **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)** ⭐ 57,226  
+   單日 +146⭐，43 日 +9,833⭐。
+14. **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** ⭐ 122,617  
+   單日 +137⭐，43 日 +13,070⭐。
+15. **[THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** ⭐ 43,571  
+   單日 +86⭐，43 日 +3,734⭐。
+16. **[yang0/handraw-style](https://github.com/yang0/handraw-style)** ⭐ 7,688  
+   單日 +68⭐，43 日 +3,677⭐。
+17. **[ruvnet/RuView](https://github.com/ruvnet/RuView)** ⭐ 104,305  
+   單日 +59⭐，43 日 +8,271⭐。
+18. **[agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)** ⭐ 37,761  
+   單日 +45⭐，43 日 +2,347⭐。
+19. **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** ⭐ 90,653  
+   單日 +44⭐，43 日 +2,975⭐。
+20. **[crmne/fastpotify](https://github.com/crmne/fastpotify)** ⭐ 10,349  
+   單日 +43⭐，43 日 +5,423⭐。
+21. **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** ⭐ 85,351  
+   單日 +29⭐，43 日 +2,013⭐。
+22. **[chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill)** ⭐ 10,697  
+   單日 +25⭐，43 日 +1,628⭐。
+23. **[openai/skills](https://github.com/openai/skills)** ⭐ 28,750  
+   單日 +20⭐，43 日 +896⭐。
+24. **[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** ⭐ 22,707  
+   單日 +16⭐，43 日 +1,213⭐。
+25. **[firecrawl/anydoc](https://github.com/firecrawl/anydoc)** ⭐ 23,545  
+   單日 +8⭐，43 日 +1,096⭐。
+26. **[ashemag/human-atlas](https://github.com/ashemag/human-atlas)** ⭐ 4,558  
+   單日 +8⭐，43 日 +537⭐。
+27. **[lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas)** ⭐ 10,348  
+   單日 +7⭐，43 日 +1,759⭐。
+28. **[XiaoDuoYa/codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt)** ⭐ 7,707  
+   單日 +7⭐，43 日 +728⭐。
+29. **[sapientinc/PRAXIST](https://github.com/sapientinc/PRAXIST)** ⭐ 5,531  
+   單日 +0⭐，43 日 +17⭐。
 
-**除籍：** rakanki911/DLSS5-Swapper（API 404，已下架/改名）
+### 🌱 追蹤新面孔單日增星
 
+1. **[storytold/craft-anything](https://github.com/storytold/craft-anything)** ⭐ 32,907 · Rust  
+   單日 +1,327⭐。
+2. **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** ⭐ 22,893 · Dart  
+   單日 +962⭐。
+3. **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** ⭐ 8,670 · Python  
+   單日 +622⭐。
+4. **[anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)** ⭐ 9,655 · Rust  
+   單日 +620⭐。
+5. **[Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)** ⭐ 57,923 · Python  
+   單日 +451⭐。
+6. **[heydamir/unslop](https://github.com/heydamir/unslop)** ⭐ 16,093 · JavaScript  
+   單日 +370⭐。
+7. **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** ⭐ 8,663 · —  
+   單日 +338⭐。
+8. **[Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock)** ⭐ 19,565 · C  
+   單日 +304⭐。
+9. **[zortos293/Lichii](https://github.com/zortos293/Lichii)** ⭐ 9,221 · C++  
+   單日 +213⭐。
+10. **[pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv)** ⭐ 11,900 · Kotlin  
+   單日 +203⭐。
+11. **[amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)** ⭐ 9,458 · TypeScript  
+   單日 +166⭐。
+12. **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** ⭐ 23,161 · TypeScript  
+   單日 +123⭐。
+13. **[wangzan101/Mika](https://github.com/wangzan101/Mika)** ⭐ 8,631 · Kotlin  
+   單日 +98⭐。
+14. **[l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)** ⭐ 9,002 · TypeScript  
+   單日 +77⭐。
+15. **[deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)** ⭐ 26,039 · Python  
+   單日 +63⭐。
 
-### 🌱 本期新面孔（2026-10-03 後新爆點，依星數）
+### 🔭 全站掃描新發現（非艦隊，既有高星）
 
-1. **[Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)** ⭐ 57,472 · Python · created 2026-10-17  
-   Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-2. **[storytold/craft-anything](https://github.com/storytold/craft-anything)** ⭐ 31,580 · Rust · created 2026-10-31  
-   Craft Anything: understand how any software works, and craft your own.
-3. **[deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)** ⭐ 25,976 · Python · created 2026-10-16  
-   High-performance, large-scale inference framework for DeepSeek models.
-4. **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** ⭐ 23,038 · TypeScript · created 2026-10-31  
-   Towards a More Autonomous Agent System.
-5. **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** ⭐ 21,931 · Dart · created 2026-10-25  
-   DeepSeek Harness 裝進口袋：手機本機運行，也能遙控你的電腦。
-6. **[Zagitta/gpu-unlock](https://github.com/Zagitta/gpu-unlock)** ⭐ 19,261 · C · created 2026-10-18  
-   GeForce 跑 AI 只有半速？此專案為 20/30/40 系列解鎖，最高 2× FP16／BF16／TF32。
-7. **[heydamir/unslop](https://github.com/heydamir/unslop)** ⭐ 15,723 · JavaScript · created 2026-10-29  
-   A Claude skill that turns vibecoded, AI-looking UI into a designed interface.
-8. **[pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv)** ⭐ 11,697 · Kotlin · created 2026-10-20  
-   給國產電視的一塊乾淨桌面：tvOS 風格的開源 Android TV Launcher，無廣告。
-9. **[amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness)** ⭐ 9,292 · TypeScript · created 2026-10-16  
-   Agent harness for learning difficult things.
-10. **[anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)** ⭐ 9,035 · Rust · created 2026-10-29  
-   The ultimate open-source, clean-room download manager, written from scratch in pure Rust.
-11. **[zortos293/Lichii](https://github.com/zortos293/Lichii)** ⭐ 9,008 · C++ · created 2026-10-31  
-   VERY experimental Nintendo Switch 2 emulator.
-12. **[l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)** ⭐ 8,925 · TypeScript · created 2026-10-21  
-   The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap in a fast native shell.
-13. **[wangzan101/Mika](https://github.com/wangzan101/Mika)** ⭐ 8,533 · Kotlin · created 2026-10-29  
-   An on-device AI agent for Android that operates apps and the web to get things done.
-14. **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** ⭐ 8,325 · — · created 2026-11-03  
-   Agent skills（金融量化機構 Jane Street 帳號下的技能庫）。
-15. **[JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)** ⭐ 8,048 · Python · created 2026-10-29  
-   Reverse-engineer any video, shot by shot — filmed, AI-generated or coded — and how to remake it.
+- **[storytold/photocraft](https://github.com/storytold/photocraft)** ⭐ 79,434 · Rust · created 2026-09-30  
+  開源相片編輯器，Rust 從零重寫；storytold「clean-room 原生應用」系列旗艦。
+- **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** ⭐ 74,568 · JavaScript · created 2026-09-24  
+  在 DSH 安裝即用免費模型（含 DeepSeek V4.1 Flash），免登入／免 API Key。
+- **[Niko1221/Strata](https://github.com/Niko1221/Strata)** ⭐ 44,231 · C++ · created 2026-09-24  
+  在消費級硬體一鍵跑 Qwen3.8-Flash-Next，本地推論門檻再下探。
+- **[yetone/magpie](https://github.com/yetone/magpie)** ⭐ 36,598 · Go · created 2026-09-23  
+  「每個 agent 的模型入口」：Codex 接 DeepSeek、Claude 接其他模型，模型路由層。
+- **[NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)** ⭐ 35,536 · Python · created 2026-09-18  
+  非自迴歸 System 1 決策引擎，型別化選擇，主打低延遲 agent 決策。
+- **[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)** ⭐ 27,352 · JavaScript · created 2026-10-08  
+  互動式等距解剖圖 agent skill，專業視覺內容技能化。
+- **[KnifeLemon/Filee](https://github.com/KnifeLemon/Filee)** ⭐ 27,218 · C# · created 2026-09-29  
+  離線轉換 263 種檔案格式，本地優先的實用工具。
+- **[browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast)** ⭐ 24,500 · Python · created 2026-09-16  
+  號稱最快、最便宜的 web agent，browser-use 生態新分支。
+- **[google-research/harness2](https://github.com/google-research/harness2)** ⭐ 23,904 · Python · created 2026-10-06  
+  Google Research 的 agent harness 二號專案。
+- **[Droid-Deck/DroidDeck](https://github.com/Droid-Deck/DroidDeck)** ⭐ 20,174 · Kotlin · created 2026-09-24  
+  把 SteamOS 體驗帶到 Android 的遊戲前端。
+- **[robbietilton/Compositor](https://github.com/robbietilton/Compositor)** ⭐ 18,670 · Swift · created 2026-09-16  
+  macOS 上的 Photoshop 替代品，原生 Swift。
+- **[storytold/pdfcraft](https://github.com/storytold/pdfcraft)** ⭐ 20,745 · Rust · created 2026-09-30  
+  Rust 原生 PDF 閱讀／編輯器。
+- **[storytold/filmcraft](https://github.com/storytold/filmcraft)** ⭐ 18,290 · Rust · created 2026-09-30  
+  Rust 原生非線性影片編輯器。
+- **[storytold/wordcraft](https://github.com/storytold/wordcraft)** ⭐ 18,023 · Rust · created 2026-10-07  
+  Rust 原生文書處理器。
+
+### ⚡ 7 日內新爆點
+
+- **[huamidev/GestaltX](https://github.com/huamidev/GestaltX)** ⭐ 7,595 · Swift · created 2026-11-09  
+  iOS 27.x MobileGestalt 編輯器，解鎖地區／功能旗標。
+- **[jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm)** ⭐ 3,027 · C# · created 2026-11-08  
+  在 iPhone／iPad／Mac 原生跑 Switch 遊戲。
+- **[Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN)** ⭐ 2,067 · Swift · created 2026-11-10  
+  iOS／iPadOS 系統配置與 MobileGestalt 工具箱（中文安全加固版）。
+- **[apex-compute/ANR](https://github.com/apex-compute/ANR)** ⭐ 1,860 · C++ · created 2026-11-11  
+  Apex Neural Rendering，神經渲染引擎。
+- **[deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo)** ⭐ 1,839 · TypeScript · created 2026-11-12  
+  DeepSeek 官方 Chat Demo。
+- **[FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt)** ⭐ 1,512 · TypeScript · created 2026-11-10  
+  完全本機的私人 AI 會議紀錄。
+- **[HybridRobotics/supermimic](https://github.com/HybridRobotics/supermimic)** ⭐ 1,504 · Python · created 2026-11-10  
+  人類全身動作追蹤的可微分方法。
+- **[agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat)** ⭐ 1,411 · TypeScript · created 2026-11-09  
+  可自架的 Slack 替代品，讓 agent 加入團隊頻道。
 
 ---
-*資料由 GitHub REST API + GitHub Trending 直接查詢產出 · 覆蓋 30 個追蹤 repo + 15 個新面孔*
+*資料由 GitHub REST API + GitHub Trending 直接查詢產出 · 覆蓋 29 艦隊 + 15 新面孔 + 14 掃描新發現 + 8 個 7 日內新專案*

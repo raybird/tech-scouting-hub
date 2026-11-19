@@ -1,235 +1,231 @@
 {
-  "version": "v42.1114.1200",
-  "timestamp": "2026-11-14T12:00:00+08:00",
-  "summary": "GitHub 每日技術獵頭大會報（#143）。距上期 2026-10-03 共 42 日長間隔。本期核心：orca 幾何級爆發 +40,534（+965/d）破124K全艦最速、跨越四道門檻並拉開 archify 28.2K；deepseek-harness +38,167（+909/d）破280K、DSH 生態外溢成 DeepInfer/dsh-Go/dsh-superagent 母艦；superpowers 破300K（317,289）但遭 mattpocock/skills（323,896）首度超車；hyperframes +28,038 三級跳破80K、diagram-design +23,790 破66K；RuView 破100K 入百K俱樂部；OpenBot/fastpotify 雙雙翻倍；DLSS5-Swapper 404 下架除籍、PRAXIST 止穩、deer-flow 僅+47/d 跌出前段。",
+  "version": "v43.1115.1200",
+  "timestamp": "2026-11-15T12:00:00+08:00",
+  "summary": "GitHub 每日技術獵頭大會報（#144）。核心：賽道從「技能數量」轉向「token 成本與交付工作流」。艦隊 29 檔單日 +5,524⭐、總星 2,274,588；orca +678 奪全艦單日增速王（125,147），deepseek-harness +563（281,169）、Graphify +526（147,863）、anthropics/skills +497（194,685）。新面孔 craft-anything +1,327（32,907）為全場最猛，dsh-Go +962（22,893）、rea-video +622（8,670）、misterdownloadmanager +620（9,655）。王座戰 mattpocock/skills 324,557（+661）對 superpowers 317,688（+399），差距擴大至 6,869。全站新訊號：caveman 120,126 登單日 #1，dsh-our-free-model 74,568、magpie 36,598 共構「省 token／免費模型／路由」叢集；交付工具鏈 chrome-devtools-mcp 56,379、alibaba/open-code-review 51,505、Tencent LoopForge 進榜。退潮：PRAXIST +0、anydoc +8、m3e-canvas +7；archify 96,483 距 100K 僅 3,517。",
   "trending": {
     "global_new": [
-      "Gathin23/cleanyourtv",
-      "storytold/craft-anything",
-      "deepseek-ai/DeepInfer",
-      "deepseek-ai/dsh-superagent-prototype",
-      "ccch1mneyyy/dsh-Go",
-      "Zagitta/gpu-unlock",
-      "heydamir/unslop",
-      "pengchujin/aerial-tv"
+      "huamidev/GestaltX",
+      "jhaizhou-ops/S2Arm",
+      "Kianuni/Erosion-CN",
+      "apex-compute/ANR",
+      "deepseek-ai/chat-demo",
+      "FrigadeHQ/yogurt",
+      "HybridRobotics/supermimic",
+      "agentes-chat/agentes-chat"
     ],
     "rising": [
+      "storytold/craft-anything",
+      "ccch1mneyyy/dsh-Go",
       "stablyai/orca",
+      "JuneYaooo/rea-video",
+      "anefzaoui/misterdownloadmanager",
+      "Gathin23/cleanyourtv",
       "deepseek-ai/deepseek-harness",
-      "heygen-com/hyperframes",
-      "cathrynlavery/diagram-design",
-      "Graphify-Labs/graphify",
       "mattpocock/skills"
     ],
     "global_active": [
-      "stablyai/orca",
-      "deepseek-ai/deepseek-harness",
-      "heygen-com/hyperframes",
-      "Graphify-Labs/graphify",
-      "cathrynlavery/diagram-design",
+      "mattpocock/skills",
       "obra/superpowers",
-      "tt-a1i/archify",
-      "addyosmani/agent-skills",
-      "blader/humanizer",
-      "diegosouzapw/OmniRoute",
+      "deepseek-ai/deepseek-harness",
       "anthropics/skills",
-      "TauricResearch/TradingAgents"
+      "Graphify-Labs/graphify",
+      "stablyai/orca",
+      "TauricResearch/TradingAgents",
+      "addyosmani/agent-skills",
+      "ruvnet/RuView",
+      "tt-a1i/archify",
+      "JuliusBrussee/caveman",
+      "ChromeDevTools/chrome-devtools-mcp"
     ]
   },
   "trends": [
-    "stablyai/orca 124,469⭐（+965/d）：42日+40,534幾何級爆發，連破90K/100K/110K/120K，全艦最速，ADE賽道定局。",
-    "deepseek-ai/deepseek-harness 280,606⭐（+909/d）：42日+38,167破280K，生態外溢 DeepInfer/dsh-Go/dsh-superagent 成母艦。",
-    "heygen-com/hyperframes 83,999⭐（+668/d）：42日+28,038三級跳破80K，HTML→Video 工具型技能主流化。",
-    "Graphify-Labs/graphify 147,337⭐（+571/d）：42日+23,977破140K，知識圖譜龍頭長線動能回歸。",
-    "cathrynlavery/diagram-design 66,911⭐（+566/d）：42日+23,790（1.55x）破60K，設計品味skill化。",
-    "obra/superpowers 317,289⭐（+542/d）：42日+22,771破300K，但遭 mattpocock/skills 323,896 首度超越，王座受挑戰。",
-    "tt-a1i/archify 96,247⭐（+474/d）：42日+19,919逼近100K，總星數遭orca超越但垂直基本盤穩固。",
-    "addyosmani/agent-skills 117,196⭐（+396/d）：42日+16,627破110K，企業技能品牌化三本柱之一。",
-    "ruvnet/RuView 104,246⭐（+196/d）：42日+8,212正式破100K，成艦隊第六個百K專案。",
-    "rakanki911/DLSS5-Swapper：API 404 已下架/改名，30檔唯一除籍，長尾工具生命週期風險案例。"
+    "orca 125,147⭐（+678/d）：全艦單日增速第一，站穩 125K，ADE 賽道仍是最大動能來源。",
+    "deepseek-harness 281,169⭐（+563/d）：破 281K，DSH 生態持續外溢（dsh-Go +962、dsh-our-free-model 74,568、DeepInfer 26,039）。",
+    "Graphify 147,863⭐（+526/d）：知識圖譜長線動能未歇，穩居第三。",
+    "anthropics/skills 194,685⭐（+497/d）：距 200K 僅 5,315，官方錨點續強。",
+    "craft-anything 32,907⭐（+1327/d）：全 44 檔追蹤中單日最猛，Rust clean-room 敘事發酵。",
+    "mattpocock/skills 324,557⭐（+661/d）對 superpowers 317,688⭐（+399/d）：王座差距擴至 6,869，個人品牌技能庫續壓框架派。",
+    "caveman 120,126⭐（全站單日 #1）：以「少 token 做同樣的事」竄起，與 dsh-our-free-model、magpie、OmniRoute 形成成本優化叢集。",
+    "交付工作流工具進榜：chrome-devtools-mcp 56,379、alibaba/open-code-review 51,505、Tencent LoopForge、plannotator 11,243，agent 從「會寫」轉向「會審、會交付」。",
+    "clean-room 原生應用波：storytold 五件套（photocraft 79,434／craft-anything 32,907／pdfcraft 20,745／filmcraft 18,290／wordcraft 18,023）＋Filee 27,218＋misterdownloadmanager 9,655。",
+    "退潮與風險：PRAXIST +0（5,531 凍結）、anydoc +8、m3e-canvas +7、codex-with-chatgpt +7；archify 96,483⭐ 距 100K 3,517。"
   ],
   "monthly": {
-    "title": "艦隊對照 (2026-10-03 – 2026-11-14，42日)",
+    "title": "艦隊對照 (2026-10-03 – 2026-11-15，43日)",
     "projects": [
       {
         "repo": "stablyai/orca",
-        "stars": 124469,
+        "stars": 125147,
         "lang": "TypeScript",
-        "desc": "+40,534/42日"
+        "desc": "+41,212/43日"
       },
       {
         "repo": "deepseek-ai/deepseek-harness",
-        "stars": 280606,
+        "stars": 281169,
         "lang": "TypeScript",
-        "desc": "+38,167/42日"
+        "desc": "+38,730/43日"
       },
       {
         "repo": "heygen-com/hyperframes",
-        "stars": 83999,
+        "stars": 84397,
         "lang": "TypeScript",
-        "desc": "+28,038/42日"
+        "desc": "+28,436/43日"
       },
       {
         "repo": "Graphify-Labs/graphify",
-        "stars": 147337,
+        "stars": 147863,
         "lang": "Python",
-        "desc": "+23,977/42日"
+        "desc": "+24,503/43日"
       },
       {
         "repo": "cathrynlavery/diagram-design",
-        "stars": 66911,
+        "stars": 67190,
         "lang": "HTML",
-        "desc": "+23,790/42日"
+        "desc": "+24,069/43日"
       },
       {
         "repo": "obra/superpowers",
-        "stars": 317289,
+        "stars": 317688,
         "lang": "Shell",
-        "desc": "+22,771/42日"
+        "desc": "+23,170/43日"
       },
       {
         "repo": "tt-a1i/archify",
-        "stars": 96247,
+        "stars": 96483,
         "lang": "JavaScript",
-        "desc": "+19,919/42日"
+        "desc": "+20,155/43日"
       },
       {
         "repo": "addyosmani/agent-skills",
-        "stars": 117196,
+        "stars": 117620,
         "lang": "JavaScript",
-        "desc": "+16,627/42日"
+        "desc": "+17,051/43日"
       },
       {
         "repo": "blader/humanizer",
-        "stars": 68865,
+        "stars": 69169,
         "lang": "Python",
-        "desc": "+15,246/42日"
-      },
-      {
-        "repo": "diegosouzapw/OmniRoute",
-        "stars": 87203,
-        "lang": "TypeScript",
-        "desc": "+14,790/42日"
+        "desc": "+15,550/43日"
       },
       {
         "repo": "anthropics/skills",
-        "stars": 194188,
+        "stars": 194685,
         "lang": "Python",
-        "desc": "+14,765/42日"
+        "desc": "+15,262/43日"
+      },
+      {
+        "repo": "diegosouzapw/OmniRoute",
+        "stars": 87518,
+        "lang": "TypeScript",
+        "desc": "+15,105/43日"
       },
       {
         "repo": "TauricResearch/TradingAgents",
-        "stars": 122480,
+        "stars": 122617,
         "lang": "Python",
-        "desc": "+12,933/42日"
+        "desc": "+13,070/43日"
       },
       {
         "repo": "K-Dense-AI/scientific-agent-skills",
-        "stars": 57080,
+        "stars": 57226,
         "lang": "Python",
-        "desc": "+9,687/42日"
+        "desc": "+9,833/43日"
       },
       {
         "repo": "ruvnet/RuView",
-        "stars": 104246,
+        "stars": 104305,
         "lang": "Rust",
-        "desc": "+8,212/42日"
+        "desc": "+8,271/43日"
       },
       {
         "repo": "CopilotKit/OpenBot",
-        "stars": 12138,
+        "stars": 12295,
         "lang": "TypeScript",
-        "desc": "+6,239/42日"
+        "desc": "+6,396/43日"
       },
       {
         "repo": "crmne/fastpotify",
-        "stars": 10306,
+        "stars": 10349,
         "lang": "Rust",
-        "desc": "+5,380/42日"
+        "desc": "+5,423/43日"
       },
       {
         "repo": "THU-MAIC/OpenMAIC",
-        "stars": 43485,
+        "stars": 43571,
         "lang": "TypeScript",
-        "desc": "+3,648/42日"
+        "desc": "+3,734/43日"
       },
       {
         "repo": "yang0/handraw-style",
-        "stars": 7620,
+        "stars": 7688,
         "lang": "HTML",
-        "desc": "+3,609/42日"
+        "desc": "+3,677/43日"
       },
       {
         "repo": "koala73/worldmonitor",
-        "stars": 90609,
+        "stars": 90653,
         "lang": "TypeScript",
-        "desc": "+2,931/42日"
+        "desc": "+2,975/43日"
       },
       {
         "repo": "agentscope-ai/QwenPaw",
-        "stars": 37716,
+        "stars": 37761,
         "lang": "TypeScript",
-        "desc": "+2,302/42日"
+        "desc": "+2,347/43日"
       },
       {
         "repo": "bytedance/deer-flow",
-        "stars": 85322,
+        "stars": 85351,
         "lang": "Python",
-        "desc": "+1,984/42日"
+        "desc": "+2,013/43日"
       },
       {
         "repo": "lnkiai/m3e-canvas",
-        "stars": 10341,
+        "stars": 10348,
         "lang": "TypeScript",
-        "desc": "+1,752/42日"
+        "desc": "+1,759/43日"
       },
       {
         "repo": "chuspeeism/dashi-ppt-skill",
-        "stars": 10672,
+        "stars": 10697,
         "lang": "JavaScript",
-        "desc": "+1,603/42日"
+        "desc": "+1,628/43日"
       },
       {
         "repo": "PrimeIntellect-ai/prime-agent",
-        "stars": 22691,
-        "lang": "TypeScript",
-        "desc": "+1,197/42日"
+        "stars": 22707,
+        "lang": "Rust",
+        "desc": "+1,213/43日"
       },
       {
         "repo": "firecrawl/anydoc",
-        "stars": 23537,
+        "stars": 23545,
         "lang": "Rust",
-        "desc": "+1,088/42日"
+        "desc": "+1,096/43日"
       },
       {
         "repo": "openai/skills",
-        "stars": 28730,
+        "stars": 28750,
         "lang": "Python",
-        "desc": "+876/42日"
+        "desc": "+896/43日"
       },
       {
         "repo": "XiaoDuoYa/codex-with-chatgpt",
-        "stars": 7700,
-        "lang": "—",
-        "desc": "+721/42日"
+        "stars": 7707,
+        "lang": "TypeScript",
+        "desc": "+728/43日"
       },
       {
         "repo": "ashemag/human-atlas",
-        "stars": 4550,
+        "stars": 4558,
         "lang": "TypeScript",
-        "desc": "+529/42日"
+        "desc": "+537/43日"
       },
       {
         "repo": "sapientinc/PRAXIST",
         "stars": 5531,
         "lang": "Python",
-        "desc": "+17/42日"
-      },
-      {
-        "repo": "rakanki911/DLSS5-Swapper",
-        "stars": null,
-        "lang": "—",
-        "desc": "已下架（404）"
+        "desc": "+17/43日"
       }
     ]
   }
