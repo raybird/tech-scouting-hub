@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-size="medium">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>GitHub 技術獵頭大會報 - 2026-11-21 (#146)</title>
+<style>
+:root { --primary:#3fb950; --bg:#0d1117; --card-bg:#161b22; --text:#c9d1d9; --border:#30363d; }
+html[data-size="small"] { font-size:14px; } html[data-size="medium"] { font-size:16px; } html[data-size="large"] { font-size:18px; }
+body { background:var(--bg); color:var(--text); font-family:-apple-system,system-ui,sans-serif; margin:0; padding:1.5rem; line-height:1.6; }
+.container { max-width:800px; margin:0 auto; }
+header { border-bottom:1px solid var(--border); padding-bottom:1rem; margin-bottom:1.5rem; display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:4px; }
+h1 { color:var(--primary); font-size:1.2rem; margin:0; text-transform:uppercase; letter-spacing:2px; }
+.summary-strip { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:2rem; }
+.stat { background:var(--card-bg); border:1px solid var(--border); border-radius:8px; padding:.7rem; text-align:center; }
+.stat .num { color:var(--primary); font-size:1.15rem; font-weight:800; } .stat .lab { font-size:.7rem; color:#8b949e; }
+.section-title { color:var(--primary); font-size:.95rem; font-weight:800; margin:2rem 0 1rem; text-transform:uppercase; letter-spacing:1px; border-left:3px solid var(--primary); padding-left:10px; }
+.trending-card { background:var(--card-bg); padding:1.5rem; border-radius:8px; border:1px solid var(--border); margin-bottom:1.5rem; transition:.3s; }
+.trending-card:hover { border-color:var(--primary); }
+.repo-name { font-size:1.1rem; font-weight:800; color:#58a6ff; text-decoration:none; display:block; margin-bottom:5px; }
+.repo-desc { font-size:.9rem; color:#8b949e; margin-bottom:10px; }
+.repo-meta { font-size:.75rem; color:#f0883e; font-weight:700; }
+.tag { display:inline-block; background:#1f2d3d; color:#58a6ff; font-size:.7rem; padding:2px 8px; border-radius:10px; margin-right:5px; }
+.delta-pos { color:#3fb950; font-weight:700; } .delta-fire { color:#f0883e; font-weight:700; } .delta-mega { color:#ff6b35; font-weight:700; } .delta-neg { color:#f85149; font-weight:700; }
+.analysis-section { margin-top:3rem; border-top:2px solid var(--border); padding-top:2rem; }
+.analysis-title { color:var(--primary); font-size:1rem; font-weight:800; margin-bottom:1rem; text-transform:uppercase; }
+.analysis-content { font-size:.95rem; line-height:1.8; color:#aaa; }
+.weekly-row { background:var(--card-bg); border:1px solid var(--border); border-radius:6px; padding:.7rem .9rem; margin-bottom:8px; font-size:.85rem; }
+.weekly-name { color:#58a6ff; text-decoration:none; font-weight:700; } .weekly-stars { color:#f0883e; font-weight:700; margin-left:8px; } .weekly-note { color:#8b949e; font-size:.75rem; margin-top:2px; }
+.monthly-section { margin-top:2rem; border-top:1px solid var(--border); padding-top:1.5rem; }
+.monthly-title { color:#f0883e; font-size:.9rem; font-weight:800; margin-bottom:.8rem; text-transform:uppercase; }
+.monthly-grid { display:grid; grid-template-columns:1fr 1fr; gap:.8rem; }
+.monthly-item { background:var(--card-bg); padding:.8rem; border-radius:6px; border:1px solid var(--border); font-size:.8rem; }
+.monthly-item .stars { color:#f0883e; font-weight:700; }
+.archives-link { margin-top:2rem; text-align:center; } .archives-link a { color:#58a6ff; font-size:.85rem; }
+footer { text-align:center; color:#444; font-size:.75rem; margin-top:5rem; }
+.fresh-badge { background:#3fb950; color:#0d1117; font-size:.6rem; padding:1px 6px; border-radius:8px; font-weight:800; margin-left:5px; }
+.milestone { background:#f0883e; color:#0d1117; font-size:.6rem; padding:1px 6px; border-radius:8px; font-weight:800; margin-left:5px; }
+.fire-badge { background:#ff6b35; color:#fff; font-size:.6rem; padding:1px 6px; border-radius:8px; font-weight:800; margin-left:5px; }
+.mega-badge { background:#ff0040; color:#fff; font-size:.6rem; padding:1px 6px; border-radius:8px; font-weight:800; margin-left:5px; }
+.corp-badge { background:#6e40c9; color:#fff; font-size:.6rem; padding:1px 6px; border-radius:8px; font-weight:800; margin-left:5px; }
+.warn-badge { background:#f85149; color:#fff; font-size:.6rem; padding:1px 6px; border-radius:8px; font-weight:800; margin-left:5px; }
+@media (max-width:520px) { .summary-strip { grid-template-columns:repeat(2,1fr); } .monthly-grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body><div class="container">
+<header><h1>TECH SCOUTING</h1><div style="font-size:.75rem;color:#666;">v45.1121.1200 | 2026-11-21 12:00 (CST) · #146 · W47 週六</div></header>
+<div class="summary-strip">
+<div class="stat"><div class="num">10</div><div class="lab">核心對照倉庫</div></div>
+<div class="stat"><div class="num">+6,111</div><div class="lab">核心快照差（非單日榜）</div></div>
+<div class="stat"><div class="num">+1,622/d</div><div class="lab">Claude-BugHunter 日榜 #1</div></div>
+<div class="stat"><div class="num">6,122</div><div class="lab">mattpocock－superpowers 差距</div></div>
+</div>
+
+<div class="section-title">📊 核心艦隊對照（2026-11-20 → 2026-11-21，API 快照差）</div>
+<div class="weekly-row"><a href="https://github.com/stablyai/orca" class="weekly-name">stablyai/orca</a><span class="weekly-stars">130,037 → 131,161（+1,124）</span><div class="weekly-note">絕對增量第一，站穩 131K；ADE 艦隊管理動能未衰。 · TypeScript</div></div>
+<div class="weekly-row"><a href="https://github.com/storytold/craft-anything" class="weekly-name">storytold/craft-anything</a><span class="weekly-stars">38,677 → 39,611（+934）</span><div class="weekly-note">相對增幅 +2.41% 居核心首位，clean-room Rust 熱潮延續。 · Rust</div></div>
+<div class="weekly-row"><a href="https://github.com/mattpocock/skills" class="weekly-name">mattpocock/skills</a><span class="weekly-stars">328,251 → 329,055（+804）</span><div class="weekly-note">個人技能庫王座續守，與 superpowers 差距 6,042→6,122。 · Shell</div></div>
+<div class="weekly-row"><a href="https://github.com/ccch1mneyyy/dsh-Go" class="weekly-name">ccch1mneyyy/dsh-Go</a><span class="weekly-stars">28,363 → 29,088（+725）</span><div class="weekly-note">第三方 DSH 用戶端相對增幅 +2.56% 最高。 · Dart</div></div>
+<div class="weekly-row"><a href="https://github.com/obra/superpowers" class="weekly-name">obra/superpowers</a><span class="weekly-stars">322,209 → 322,933（+724）</span><div class="weekly-note">官方日增 +890/d（較昨日 +2,028/d 降溫），仍在日榜 #2。 · Shell</div></div>
+<div class="weekly-row"><a href="https://github.com/Graphify-Labs/graphify" class="weekly-name">Graphify-Labs/graphify</a><span class="weekly-stars">150,710 → 151,229（+519）</span><div class="weekly-note">知識圖譜突破 151K，長線穩定。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/deepseek-ai/deepseek-harness" class="weekly-name">deepseek-ai/deepseek-harness</a><span class="weekly-stars">284,306 → 284,753（+447）</span><div class="weekly-note">母艦高原續走，動能仍集中在外圍用戶端。 · TypeScript</div></div>
+<div class="weekly-row"><a href="https://github.com/anthropics/skills" class="weekly-name">anthropics/skills</a><span class="weekly-stars">197,761 → 198,109（+348）</span><div class="weekly-note">官方 Agent Skills 逼近 200K。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/tt-a1i/archify" class="weekly-name">tt-a1i/archify</a><span class="weekly-stars">98,097 → 98,374（+277）</span><div class="weekly-note">距 100K 僅 1,626；11/21 仍有 commit。 · JavaScript</div></div>
+<div class="weekly-row"><a href="https://github.com/JuliusBrussee/caveman" class="weekly-name">JuliusBrussee/caveman</a><span class="weekly-stars">121,602 → 121,811（+209）</span><div class="weekly-note">省 token 敘事低增速滲透。 · Go</div></div>
+<div class="monthly-section"><div class="monthly-title">合計快照差：+6,111（11/20 → 11/21 REST API）</div><div class="monthly-grid">
+<div class="monthly-item">口徑聲明<span class="stars"> stars today</span>：官方 trending 數字另列，不與本快照差相加；總星數以 repo API 為準。</div>
+<div class="monthly-item">王座<span class="stars"> 6,122</span>：mattpocock/skills 329,055 對 superpowers 322,933；差距微幅擴大 80。</div>
+</div></div>
+
+<div class="section-title">📈 GitHub 官方今日 Trending（2026-11-21 12:00 CST 抓取）</div>
+<div class="weekly-row"><a href="https://github.com/elementalsouls/Claude-BugHunter" class="weekly-name">elementalsouls/Claude-BugHunter</a><span class="weekly-stars">⭐ 14,495 · +1,622/d</span><div class="weekly-note">全站日榜 #1；82 skills／15 slash commands／681 揭露模式。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/obra/superpowers" class="weekly-name">obra/superpowers</a><span class="weekly-stars">⭐ 322,933 · +890/d</span><div class="weekly-note">agentic skills 框架穩居日榜 #2。 · Shell</div></div>
+<div class="weekly-row"><a href="https://github.com/HKUDS/CLI-Anything" class="weekly-name">HKUDS/CLI-Anything</a><span class="weekly-stars">⭐ 61,475 · +773/d</span><div class="weekly-note">把所有軟體變成 agent-native CLI。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/jingyaogong/minimind" class="weekly-name">jingyaogong/minimind</a><span class="weekly-stars">⭐ 67,748 · +847/d</span><div class="weekly-note">兩小時從零訓練 64M 模型，教育型 LLM 再加速。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/cursor/plugins" class="weekly-name">cursor/plugins</a><span class="weekly-stars">⭐ 17,883 · +299/d</span><div class="weekly-note">Cursor 外掛規範與官方外掛。 · TypeScript</div></div>
+<div class="weekly-row"><a href="https://github.com/firecrawl/firecrawl" class="weekly-name">firecrawl/firecrawl</a><span class="weekly-stars">⭐ 205,403 · +1,241/d</span><div class="weekly-note">agent 知識基礎設施，550+ 資料來源單 API。 · TypeScript</div></div>
+<div class="weekly-row"><a href="https://github.com/nginx/nginx" class="weekly-name">nginx/nginx</a><span class="weekly-stars">⭐ 32,598 · +246/d</span><div class="weekly-note">基礎設施老將再入榜。 · C</div></div>
+<div class="weekly-row"><a href="https://github.com/openvinotoolkit/openvino" class="weekly-name">openvinotoolkit/openvino</a><span class="weekly-stars">⭐ 11,813 · +217/d</span><div class="weekly-note">本地推論優化與部署工具鏈。 · C++</div></div>
+<div class="weekly-row"><a href="https://github.com/cathrynlavery/diagram-design" class="weekly-name">cathrynlavery/diagram-design</a><span class="weekly-stars">⭐ 69,356 · +636/d</span><div class="weekly-note">45 種圖表類型的設計技能，自含 HTML+SVG。 · HTML</div></div>
+<div class="weekly-row"><a href="https://github.com/mvanhorn/last30days-skill" class="weekly-name">mvanhorn/last30days-skill</a><span class="weekly-stars">⭐ 71,516 · +681/d</span><div class="weekly-note">跨平台近 30 天研究技能。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/google-labs-code/stitch-skills" class="weekly-name">google-labs-code/stitch-skills</a><span class="weekly-stars">⭐ 11,093 · +315/d</span><div class="weekly-note">Google Labs 的 Stitch MCP 配套技能庫。 · TypeScript</div></div>
+<div class="weekly-row"><a href="https://github.com/mjmirza/app-store-compliance" class="weekly-name">mjmirza/app-store-compliance</a><span class="weekly-stars">⭐ 2,827 · +869/d</span><div class="weekly-note">117 種被拒模式＋95 個法規期限，合規技能化爆發。 · Shell</div></div>
+<div class="weekly-row"><a href="https://github.com/Tracer-Cloud/opensre" class="weekly-name">Tracer-Cloud/opensre</a><span class="weekly-stars">⭐ 13,675 · +466/d</span><div class="weekly-note">CI/CD 可靠性 agent，日增較昨日 +38/d 放大 12 倍。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/toeverything/AFFiNE" class="weekly-name">toeverything/AFFiNE</a><span class="weekly-stars">⭐ 75,873 · +676/d</span><div class="weekly-note">隱私優先知識庫，日增回升。 · TypeScript</div></div>
+<div class="weekly-row"><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" class="weekly-name">XiaoYouChR/Ghost-Downloader-3</a><span class="weekly-stars">⭐ 13,832 · +1,082/d</span><div class="weekly-note">下載器長尾爆發，非 AI 項目罕見攻上日榜前段。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/zhouxiaoka/autoclip" class="weekly-name">zhouxiaoka/autoclip</a><span class="weekly-stars">⭐ 12,283 · +979/d</span><div class="weekly-note">一鍵長影片轉短影片，中文創作者工作流。 · Python</div></div>
+
+<div class="section-title">🌱 高權重 reform 與七日內爆點</div>
+<div class="trending-list"><div class="trending-card"><a href="https://github.com/erkamyaman/rust-anything" class="repo-name">erkamyaman/rust-anything <span class="fresh-badge">7 日內</span><span class="mega-badge">+1,371</span></a><p class="repo-desc">逐塊以 Rust 重寫 app，並用原始 runtime 行為驗證；11/16 建立，六日 6,757⭐。</p><div class="repo-meta"><span class="tag">Rust</span><span class="tag">created 2026-11-16</span>⭐ 6,757 · 11/20→21 +1,371</div></div><div class="trending-card"><a href="https://github.com/sybil-solutions/inference-optimisation-skill" class="repo-name">sybil-solutions/inference-optimisation-skill <span class="fresh-badge">7 日內</span><span class="tag">降溫</span></a><p class="repo-desc">本地 LLM 推論速度 hill-climbing 技能；增量由 +85 觀察，爆發後進入平台期。</p><div class="repo-meta"><span class="tag">Python</span>⭐ 1,356 · +85</div></div><div class="trending-card"><a href="https://github.com/mjmirza/app-store-compliance" class="repo-name">mjmirza/app-store-compliance <span class="fire-badge">+859</span></a><p class="repo-desc">上架被拒模式與法規期限封裝；較昨日 +859（+43.65%），合規技能化最速。</p><div class="repo-meta"><span class="tag">Shell</span>⭐ 2,827 · 官方 +869/d</div></div><div class="trending-card"><a href="https://github.com/morluto/rea" class="repo-name">morluto/rea <span class="corp-badge">471K</span></a><p class="repo-desc">Reverse engineer anything with agents；高基數仍 +1,412，README 自帶仿冒警告。</p><div class="repo-meta"><span class="tag">TypeScript</span>⭐ 471,649</div></div><div class="trending-card"><a href="https://github.com/openclaw/openclaw" class="repo-name">openclaw/openclaw <span class="corp-badge">395K</span></a><p class="repo-desc">Any OS, any platform 的行動 agent；高基數增量放緩至 +86。</p><div class="repo-meta"><span class="tag">TypeScript</span>⭐ 394,933</div></div><div class="trending-card"><a href="https://github.com/affaan-m/ECC" class="repo-name">affaan-m/ECC <span class="corp-badge">308K</span></a><p class="repo-desc">Agent harness 性能優化系統：skills、instincts、memory、security。</p><div class="repo-meta"><span class="tag">JavaScript</span>⭐ 307,910 · +552</div></div><div class="trending-card"><a href="https://github.com/NousResearch/hermes-agent" class="repo-name">NousResearch/hermes-agent <span class="corp-badge">265K</span></a><p class="repo-desc">會跟著使用者成長的 agent，研究機構背書。</p><div class="repo-meta"><span class="tag">Python</span>⭐ 265,021 · +231</div></div><div class="trending-card"><a href="https://github.com/anomalyco/opencode" class="repo-name">anomalyco/opencode <span class="corp-badge">228K</span></a><p class="repo-desc">開源 coding agent；本大會報執行環境即由此系統承載。</p><div class="repo-meta"><span class="tag">TypeScript</span>⭐ 228,267 · +192</div></div></div>
+
+<div class="section-title">⚠️ 風險雷達與資料紀律</div>
+<div class="weekly-row"><span class="warn-badge">口徑</span><span class="weekly-note">本報 +6,111 是 11/20→11/21 兩次 REST API 快照差；官方 trending 的 stars today 另列，不相加。</span></div>
+<div class="weekly-row"><span class="warn-badge">官方性</span><span class="weekly-note">ccch1mneyyy/dsh-Go 是第三方 Dart 用戶端，非 deepseek-ai 官方；morluto/rea README 明確警告仿冒 repo。</span></div>
+<div class="weekly-row"><span class="warn-badge">爆量</span><span class="weekly-note">rust-anything 六日 6.8K、app-store-compliance 單日 +859；新專案 bus factor 高，需觀察增速衰減。</span></div>
+<div class="weekly-row"><span class="warn-badge">路徑</span><span class="weekly-note">排程指定的 tao-of-coding/references/.../SKILL.md 不存在；本期改用即時 GitHub trending + REST API 完成同等掃描。</span></div>
+<div class="weekly-row"><span class="warn-badge">API</span><span class="weekly-note">stargazers 時間序列端點先前回 401／403，精確值依賴 repo API 快照；官方 trending 與 API 可能有數星級誤差。</span></div>
+
+<div class="analysis-section"><div class="analysis-title">今日技術獵頭深度規訓（Scouting Insight）</div><div class="analysis-content">
+<p><strong>1. 主軸從「技能數量」轉向「驗證與交付」。</strong> Claude-BugHunter 以 +1,622/d 連任日榜 #1，firecrawl +1,241/d、opensre 由 +38/d 跳到 +466/d、CLI-Anything +773/d；agent 的價值錨點正在從會寫 skill 變成會查錯、會餵資料、會上線。</p>
+<p><strong>2. 王座換手停滯，框架派降溫。</strong> mattpocock/skills 329,055 對 superpowers 322,933，差距由 6,042 微升到 6,122；superpowers 官方日增由 +2,028/d 降到 +890/d，個人品牌庫與框架庫雙雙進入高原。</p>
+<p><strong>3. 合規與資安技能化是最明確的新賽道。</strong> app-store-compliance 單日 +859（快照 +43.65%），Claude-BugHunter 連兩日霸榜；agent 任務半徑已從寫程式擴到紅隊、上架審查與法規期限追蹤。</p>
+<p><strong>4. 方法論爆點仍強，但開始分化。</strong> rust-anything 六日 6,757⭐、單日快照 +1,371，clean-room 重寫波未退；inference-optimisation-skill 僅 +85，推論調參話題率先進入平台期。</p>
+<p><strong>5. 非 AI 工具與創作者工作流意外抬頭。</strong> Ghost-Downloader-3 +1,082/d、autoclip +979/d 同入日榜前段；在 agent 敘事之外，穩定交付與內容再生產工具仍具備大眾爆發力。</p>
+</div></div>
+<div class="archives-link"><a href="index.html">📂 查看歷史存檔</a></div>
+<footer><p>Generated by TeleNexus Tech Scouting · v45.1121.1200 · #146</p><p>Data source: GitHub REST API + https://github.com/trending（2026-11-21 12:00 CST）</p></footer>
+</div></body></html>

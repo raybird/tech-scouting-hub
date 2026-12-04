@@ -1,232 +1,344 @@
 {
-  "version": "v43.1115.1200",
-  "timestamp": "2026-11-15T12:00:00+08:00",
-  "summary": "GitHub 每日技術獵頭大會報（#144）。核心：賽道從「技能數量」轉向「token 成本與交付工作流」。艦隊 29 檔單日 +5,524⭐、總星 2,274,588；orca +678 奪全艦單日增速王（125,147），deepseek-harness +563（281,169）、Graphify +526（147,863）、anthropics/skills +497（194,685）。新面孔 craft-anything +1,327（32,907）為全場最猛，dsh-Go +962（22,893）、rea-video +622（8,670）、misterdownloadmanager +620（9,655）。王座戰 mattpocock/skills 324,557（+661）對 superpowers 317,688（+399），差距擴大至 6,869。全站新訊號：caveman 120,126 登單日 #1，dsh-our-free-model 74,568、magpie 36,598 共構「省 token／免費模型／路由」叢集；交付工具鏈 chrome-devtools-mcp 56,379、alibaba/open-code-review 51,505、Tencent LoopForge 進榜。退潮：PRAXIST +0、anydoc +8、m3e-canvas +7；archify 96,483 距 100K 僅 3,517。",
+  "version": "v53.1204.1200",
+  "timestamp": "2026-12-04T12:00:00+08:00",
+  "summary": "GitHub 每日技術獵頭大會報（#156）。核心：AI Coding Agent 技能包商品化＋Agent 知識基礎設施雙主軸延續。Claude-BugHunter 日增 +1,422 累計 34,614 蟬聯榜首；firecrawl +966（216,377⭐）、obra/superpowers +904（332,352⭐）維持千星級日增量；HKUDS/CLI-Anything +585、cathrynlavery/diagram-design +759、zhouxiaoka/autoclip +694、XiaoYouChR/Ghost-Downloader-3 +833 本土開發者專案搶眼；cursor/plugins +290、google-labs-code/stitch-skills +490、ChromeDevTools/chrome-devtools-mcp 顯示 AI 程式設計工具外掛生態擴散。16 檔每日熱門日增合計約 +9,000⭐，趨勢穩健無明顯減速。",
   "trending": {
     "global_new": [
-      "huamidev/GestaltX",
-      "jhaizhou-ops/S2Arm",
-      "Kianuni/Erosion-CN",
-      "apex-compute/ANR",
-      "deepseek-ai/chat-demo",
-      "FrigadeHQ/yogurt",
-      "HybridRobotics/supermimic",
-      "agentes-chat/agentes-chat"
+      "trustno1-coder/VIctory-NVIDIA",
+      "alesha-pro/llm.asm",
+      "nexu-io/opengame",
+      "Reukix/Reloc",
+      "gary23w/f-ck_data_brokers",
+      "sol1560/Captae"
     ],
     "rising": [
-      "storytold/craft-anything",
-      "ccch1mneyyy/dsh-Go",
-      "stablyai/orca",
-      "JuneYaooo/rea-video",
-      "anefzaoui/misterdownloadmanager",
-      "Gathin23/cleanyourtv",
-      "deepseek-ai/deepseek-harness",
-      "mattpocock/skills"
+      "HKUDS/CLI-Anything",
+      "google-labs-code/stitch-skills",
+      "mvanhorn/last30days-skill",
+      "zhouxiaoka/autoclip",
+      "cathrynlavery/diagram-design",
+      "n8n-io/nod"
     ],
     "global_active": [
-      "mattpocock/skills",
+      "elementalsouls/Claude-BugHunter",
       "obra/superpowers",
-      "deepseek-ai/deepseek-harness",
-      "anthropics/skills",
-      "Graphify-Labs/graphify",
-      "stablyai/orca",
-      "TauricResearch/TradingAgents",
-      "addyosmani/agent-skills",
-      "ruvnet/RuView",
-      "tt-a1i/archify",
-      "JuliusBrussee/caveman",
-      "ChromeDevTools/chrome-devtools-mcp"
+      "HKUDS/CLI-Anything",
+      "jingyaogong/minimind",
+      "cursor/plugins",
+      "firecrawl/firecrawl",
+      "nginx/nginx",
+      "openvinotoolkit/openvino",
+      "cathrynlavery/diagram-design",
+      "mvanhorn/last30days-skill",
+      "google-labs-code/stitch-skills",
+      "mjmirza/app-store-compliance",
+      "Tracer-Cloud/opensre",
+      "toeverything/AFFiNE",
+      "XiaoYouChR/Ghost-Downloader-3",
+      "zhouxiaoka/autoclip"
     ]
   },
   "trends": [
-    "orca 125,147⭐（+678/d）：全艦單日增速第一，站穩 125K，ADE 賽道仍是最大動能來源。",
-    "deepseek-harness 281,169⭐（+563/d）：破 281K，DSH 生態持續外溢（dsh-Go +962、dsh-our-free-model 74,568、DeepInfer 26,039）。",
-    "Graphify 147,863⭐（+526/d）：知識圖譜長線動能未歇，穩居第三。",
-    "anthropics/skills 194,685⭐（+497/d）：距 200K 僅 5,315，官方錨點續強。",
-    "craft-anything 32,907⭐（+1327/d）：全 44 檔追蹤中單日最猛，Rust clean-room 敘事發酵。",
-    "mattpocock/skills 324,557⭐（+661/d）對 superpowers 317,688⭐（+399/d）：王座差距擴至 6,869，個人品牌技能庫續壓框架派。",
-    "caveman 120,126⭐（全站單日 #1）：以「少 token 做同樣的事」竄起，與 dsh-our-free-model、magpie、OmniRoute 形成成本優化叢集。",
-    "交付工作流工具進榜：chrome-devtools-mcp 56,379、alibaba/open-code-review 51,505、Tencent LoopForge、plannotator 11,243，agent 從「會寫」轉向「會審、會交付」。",
-    "clean-room 原生應用波：storytold 五件套（photocraft 79,434／craft-anything 32,907／pdfcraft 20,745／filmcraft 18,290／wordcraft 18,023）＋Filee 27,218＋misterdownloadmanager 9,655。",
-    "退潮與風險：PRAXIST +0（5,531 凍結）、anydoc +8、m3e-canvas +7、codex-with-chatgpt +7；archify 96,483⭐ 距 100K 3,517。"
+    "口徑：16 檔每日熱門 2026-12-04 GitHub Trending 快照，官方 stars today 為 24 小時窗口。",
+    "明星穩居高檔：Claude-BugHunter +1,422/d 續登榜首，累計 34,614⭐；firecrawl +966（216,377⭐）、obra/superpowers +904（332,352⭐）維持千星級日增量。",
+    "Agent 技能包商品化延續：Claude-BugHunter（+1,422）、stitch-skills（+490）、claude-trading-skills（週榜 +1,089）圍繞 Claude Code/Cursor/Copilot 持續發熱。",
+    "知識基礎設施擴散：firecrawl（+966）、mvanhorn/last30days-skill（+689）、obsidian-skills（週榜 +2,175）顯示 Agent 對 Web 知識擷取與個人知識庫連接需求高漲。",
+    "AI 程式設計工具外掛擴散：cursor/plugins（+290）、ChromeDevTools/chrome-devtools-mcp（週榜 +933）、meta/astryx（週榜 +1,409）、ag-ui（+753）顯示 Agent 與開發工具介面協議與整合層快速成形。",
+    "本土開發者崛起：HKUDS/CLI-Anything（+585）、Ghost-Downloader-3（+833）、autoclip（+694）、diagram-design（+759）等中文語系專案日增量搶眼。",
+    "低門檻 LLM 訓練持續發燒：jingyaogong/minimind（+513，「兩小時訓練 64M 模型」）反映小型模型訓練民主化趨勢未減。",
+    "週榜新強項：backnotprop/plannotator（+1,153、週榜冠軍）、n8n-io/nod（+2,652）、GoogleChrome/modern-web-guidance-src（+1,319）、alibaba/open-code-review（+1,511）顯示 Agent 工作審核與網頁規範領域活躍。",
+    "風險：windows-* 模板化工具群疑似協調衝星；morluto/rea 仍附仿冒警告；tech-scouting-hub-git stream v52/#155 仍未 commit，版控債待清。"
   ],
   "monthly": {
-    "title": "艦隊對照 (2026-10-03 – 2026-11-15，43日)",
+    "title": "核心艦隊對照（2026-11-30；10 檔 11/29→11/30 快照差 +6,083）",
     "projects": [
       {
         "repo": "stablyai/orca",
-        "stars": 125147,
-        "lang": "TypeScript",
-        "desc": "+41,212/43日"
+        "stars": 145583,
+        "lang": "-",
+        "desc": "+1,669/11/29→30（+1.16%）· 絕對增量王，較昨 +1,223 加速 36.5%。"
       },
       {
-        "repo": "deepseek-ai/deepseek-harness",
-        "stars": 281169,
-        "lang": "TypeScript",
-        "desc": "+38,730/43日"
+        "repo": "ccch1mneyyy/dsh-Go",
+        "stars": 34691,
+        "lang": "-",
+        "desc": "+650/11/29→30（+1.91%）· 增速居艦隊第三；第三方 Dart 用戶端，非 deepseek 官方。"
       },
       {
-        "repo": "heygen-com/hyperframes",
-        "stars": 84397,
-        "lang": "TypeScript",
-        "desc": "+28,436/43日"
-      },
-      {
-        "repo": "Graphify-Labs/graphify",
-        "stars": 147863,
-        "lang": "Python",
-        "desc": "+24,503/43日"
-      },
-      {
-        "repo": "cathrynlavery/diagram-design",
-        "stars": 67190,
-        "lang": "HTML",
-        "desc": "+24,069/43日"
+        "repo": "mattpocock/skills",
+        "stars": 335707,
+        "lang": "-",
+        "desc": "+807/11/29→30（+0.24%）· 技能王座；差距由 5,664 微幅擴大到 5,695。"
       },
       {
         "repo": "obra/superpowers",
-        "stars": 317688,
+        "stars": 330012,
         "lang": "Shell",
-        "desc": "+23,170/43日"
+        "desc": "+776/11/29→30（+0.24%）· 官方 +826/d，略高於昨 +819。"
       },
       {
-        "repo": "tt-a1i/archify",
-        "stars": 96483,
-        "lang": "JavaScript",
-        "desc": "+20,155/43日"
-      },
-      {
-        "repo": "addyosmani/agent-skills",
-        "stars": 117620,
-        "lang": "JavaScript",
-        "desc": "+17,051/43日"
-      },
-      {
-        "repo": "blader/humanizer",
-        "stars": 69169,
-        "lang": "Python",
-        "desc": "+15,550/43日"
+        "repo": "storytold/craft-anything",
+        "stars": 45818,
+        "lang": "-",
+        "desc": "+539/11/29→30（+1.19%）· 增速平穩，較昨 +511 微幅回升。"
       },
       {
         "repo": "anthropics/skills",
-        "stars": 194685,
-        "lang": "Python",
-        "desc": "+15,262/43日"
+        "stars": 202411,
+        "lang": "-",
+        "desc": "+416/11/29→30（+0.21%）· 官方技能庫穩定成長。"
       },
       {
-        "repo": "diegosouzapw/OmniRoute",
-        "stars": 87518,
-        "lang": "TypeScript",
-        "desc": "+15,105/43日"
+        "repo": "deepseek-ai/deepseek-harness",
+        "stars": 288877,
+        "lang": "-",
+        "desc": "+398/11/29→30（+0.14%）· 大體量低增速（+0.14%）。"
       },
       {
-        "repo": "TauricResearch/TradingAgents",
-        "stars": 122617,
-        "lang": "Python",
-        "desc": "+13,070/43日"
+        "repo": "Graphify-Labs/graphify",
+        "stars": 155065,
+        "lang": "-",
+        "desc": "+398/11/29→30（+0.26%）· 維持 15 萬星級。"
       },
       {
-        "repo": "K-Dense-AI/scientific-agent-skills",
-        "stars": 57226,
-        "lang": "Python",
-        "desc": "+9,833/43日"
+        "repo": "tt-a1i/archify",
+        "stars": 101514,
+        "lang": "-",
+        "desc": "+245/11/29→30（+0.24%）· 續守 10 萬星門檻。"
       },
       {
-        "repo": "ruvnet/RuView",
-        "stars": 104305,
-        "lang": "Rust",
-        "desc": "+8,271/43日"
-      },
-      {
-        "repo": "CopilotKit/OpenBot",
-        "stars": 12295,
-        "lang": "TypeScript",
-        "desc": "+6,396/43日"
-      },
-      {
-        "repo": "crmne/fastpotify",
-        "stars": 10349,
-        "lang": "Rust",
-        "desc": "+5,423/43日"
-      },
-      {
-        "repo": "THU-MAIC/OpenMAIC",
-        "stars": 43571,
-        "lang": "TypeScript",
-        "desc": "+3,734/43日"
-      },
-      {
-        "repo": "yang0/handraw-style",
-        "stars": 7688,
-        "lang": "HTML",
-        "desc": "+3,677/43日"
-      },
-      {
-        "repo": "koala73/worldmonitor",
-        "stars": 90653,
-        "lang": "TypeScript",
-        "desc": "+2,975/43日"
-      },
-      {
-        "repo": "agentscope-ai/QwenPaw",
-        "stars": 37761,
-        "lang": "TypeScript",
-        "desc": "+2,347/43日"
-      },
-      {
-        "repo": "bytedance/deer-flow",
-        "stars": 85351,
-        "lang": "Python",
-        "desc": "+2,013/43日"
-      },
-      {
-        "repo": "lnkiai/m3e-canvas",
-        "stars": 10348,
-        "lang": "TypeScript",
-        "desc": "+1,759/43日"
-      },
-      {
-        "repo": "chuspeeism/dashi-ppt-skill",
-        "stars": 10697,
-        "lang": "JavaScript",
-        "desc": "+1,628/43日"
-      },
-      {
-        "repo": "PrimeIntellect-ai/prime-agent",
-        "stars": 22707,
-        "lang": "Rust",
-        "desc": "+1,213/43日"
-      },
-      {
-        "repo": "firecrawl/anydoc",
-        "stars": 23545,
-        "lang": "Rust",
-        "desc": "+1,096/43日"
-      },
-      {
-        "repo": "openai/skills",
-        "stars": 28750,
-        "lang": "Python",
-        "desc": "+896/43日"
-      },
-      {
-        "repo": "XiaoDuoYa/codex-with-chatgpt",
-        "stars": 7707,
-        "lang": "TypeScript",
-        "desc": "+728/43日"
-      },
-      {
-        "repo": "ashemag/human-atlas",
-        "stars": 4558,
-        "lang": "TypeScript",
-        "desc": "+537/43日"
-      },
-      {
-        "repo": "sapientinc/PRAXIST",
-        "stars": 5531,
-        "lang": "Python",
-        "desc": "+17/43日"
+        "repo": "JuliusBrussee/caveman",
+        "stars": 123742,
+        "lang": "-",
+        "desc": "+185/11/29→30（+0.15%）· 艦隊增量末位。"
       }
-    ]
-  }
+    ],
+    "comparable_snapshot_delta": 6083,
+    "all_core_delta": 6083
+  },
+  "trending_daily": [
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "stars": 34614,
+      "today": 1422
+    },
+    {
+      "repo": "obra/superpowers",
+      "stars": 332352,
+      "today": 904
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "stars": 70647,
+      "today": 585
+    },
+    {
+      "repo": "jingyaogong/minimind",
+      "stars": 75367,
+      "today": 513
+    },
+    {
+      "repo": "cursor/plugins",
+      "stars": 21423,
+      "today": 290
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "stars": 216377,
+      "today": 966
+    },
+    {
+      "repo": "nginx/nginx",
+      "stars": 34372,
+      "today": 119
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "stars": 13763,
+      "today": 126
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "stars": 78675,
+      "today": 759
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "stars": 80321,
+      "today": 689
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "stars": 16203,
+      "today": 490
+    },
+    {
+      "repo": "mjmirza/app-store-compliance",
+      "stars": 11010,
+      "today": 402
+    },
+    {
+      "repo": "Tracer-Cloud/opensre",
+      "stars": 18071,
+      "today": 365
+    },
+    {
+      "repo": "toeverything/AFFiNE",
+      "stars": 82203,
+      "today": 446
+    },
+    {
+      "repo": "XiaoYouChR/Ghost-Downloader-3",
+      "stars": 24382,
+      "today": 833
+    },
+    {
+      "repo": "zhouxiaoka/autoclip",
+      "stars": 21692,
+      "today": 694
+    }
+  ],
+  "emerging": [
+    {
+      "repo": "trustno1-coder/VIctory-NVIDIA",
+      "stars": 9647,
+      "created": "2026-11-25",
+      "lang": "Rust",
+      "delta_vs_1129": 2413,
+      "note": "RTX 調校分支，+33.36%，較昨 +89.87% 減速"
+    },
+    {
+      "repo": "Marvisak/VIctory",
+      "stars": 14431,
+      "created": "2026-11-23",
+      "lang": "Rust",
+      "delta_vs_1129": 247,
+      "note": "GTA VI on PC 主線，+1.74% 停滯"
+    },
+    {
+      "repo": "4lwayz/portwatch-vi",
+      "stars": 7721,
+      "created": "2026-11-21",
+      "lang": "JavaScript",
+      "delta_vs_1129": 355,
+      "note": "進度追蹤器，+4.82%"
+    },
+    {
+      "repo": "ZigZagBoi1/ScarlettPort",
+      "stars": 1738,
+      "created": "2026-11-24",
+      "lang": "Rust",
+      "delta_vs_1129": 139,
+      "note": "Xbox 原生 port 層，+8.69%"
+    },
+    {
+      "repo": "fxceless/victory-fork",
+      "stars": 3397,
+      "created": "2026-11-24",
+      "lang": "Rust",
+      "delta_vs_1129": 11,
+      "note": "WIP fork 近乎停滯"
+    },
+    {
+      "repo": "ProjectLeonida/mandy",
+      "stars": 3575,
+      "created": "2026-11-23",
+      "lang": "Python",
+      "delta_vs_1129": 269,
+      "note": "原 leonida 重定向，+8.14%"
+    },
+    {
+      "repo": "alesha-pro/llm.asm",
+      "stars": 3784,
+      "created": "2026-11-25",
+      "lang": "Python",
+      "delta_vs_1129": 701,
+      "note": "12 KB Qwen3-0.6B 推論＋22 KB 裸機 OS"
+    },
+    {
+      "repo": "nexu-io/opengame",
+      "stars": 3723,
+      "created": "2026-11-25",
+      "lang": "TypeScript",
+      "delta_vs_1129": 690,
+      "note": "Super Game Agent，+22.75%"
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "stars": 2406,
+      "created": "2026-11-23",
+      "lang": "JavaScript",
+      "delta_vs_1129": 556,
+      "note": "prompt 轉形式化驗證證明"
+    },
+    {
+      "repo": "erkamyaman/rust-anything",
+      "stars": 11633,
+      "created": "2026-11-16",
+      "lang": "Rust",
+      "delta_vs_1129": 435,
+      "note": "+3.88%，方法論退潮"
+    },
+    {
+      "repo": "sybil-solutions/skill-distill",
+      "stars": 1066,
+      "created": "2026-11-21",
+      "lang": "Python",
+      "delta_vs_1129": 29,
+      "note": "session 蒸餾成 skill，+2.80%"
+    },
+    {
+      "repo": "sybil-solutions/inference-optimisation-skill",
+      "stars": 2978,
+      "created": "2026-11-16",
+      "lang": "Python",
+      "delta_vs_1129": 47,
+      "note": "本地 LLM 推論 hill-climbing，+1.60%"
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "stars": 12730,
+      "lang": "Python",
+      "note": "週榜 +3,016；42 工具＋機器可讀合約＋MCP"
+    },
+    {
+      "repo": "backnotprop/plannotator",
+      "stars": 15720,
+      "lang": "TypeScript",
+      "note": "週榜 +1,370；agent 工作審核 workspace"
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "stars": 11806,
+      "lang": "TypeScript",
+      "note": "週榜 +1,662；給 coding agent 的網頁規範"
+    },
+    {
+      "repo": "meta/astryx",
+      "stars": 33914,
+      "lang": "TypeScript",
+      "note": "週榜 +1,803；agent-ready design system"
+    },
+    {
+      "repo": "n8n-io/nod",
+      "stars": 5305,
+      "lang": "TypeScript",
+      "note": "週榜 +2,065（+21.8%）"
+    },
+    {
+      "repo": "morluto/rea",
+      "stars": 483570,
+      "lang": "TypeScript",
+      "note": "仿冒警告仍附，僅供風險觀察"
+    }
+  ],
+  "risk_flags": [
+    "11/27 同日建立的 windows-* 工具群擴增至 10 檔以上（1,239～1,859⭐），描述模板相似，疑似協調衝星。",
+    "Belobug/VIctory-Belobug-AMD 與 avatarmanz/VIctory-7900XTX 延續 404。",
+    "tech-scouting-hub-git stream v52/#155 與 v53/#156 產出未 commit，版控債待清；8 檔 archive untracked（11/20–11/30）。"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily（2026-12-04 12:00 CST）",
+    "https://github.com/trending?since=weekly（2026-12-04 12:00 CST）"
+  ]
 }

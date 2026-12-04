@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-TW" data-size="medium">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>GitHub 技術獵頭大會報 - 2026-11-30 (#155)</title>
+<style>
+:root { --primary:#3fb950; --bg:#0d1117; --card-bg:#161b22; --text:#c9d1d9; --border:#30363d; }
+html[data-size="small"] { font-size:14px; } html[data-size="medium"] { font-size:16px; } html[data-size="large"] { font-size:18px; }
+body { background:var(--bg); color:var(--text); font-family:-apple-system,system-ui,sans-serif; margin:0; padding:1.5rem; line-height:1.6; }
+.container { max-width:800px; margin:0 auto; }
+header { border-bottom:1px solid var(--border); padding-bottom:1rem; margin-bottom:1.5rem; display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:4px; }
+h1 { color:var(--primary); font-size:1.2rem; margin:0; text-transform:uppercase; letter-spacing:2px; }
+.summary-strip { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:2rem; }
+.stat { background:var(--card-bg); border:1px solid var(--border); border-radius:8px; padding:.7rem; text-align:center; }
+.stat .num { color:var(--primary); font-size:1.15rem; font-weight:800; } .stat .lab { font-size:.7rem; color:#8b949e; }
+.section-title { color:var(--primary); font-size:.95rem; font-weight:800; margin:2rem 0 1rem; text-transform:uppercase; letter-spacing:1px; border-left:3px solid var(--primary); padding-left:10px; }
+.trending-card { background:var(--card-bg); padding:1.5rem; border-radius:8px; border:1px solid var(--border); margin-bottom:1.5rem; transition:.3s; }
+.trending-card:hover { border-color:var(--primary); }
+.repo-name { font-size:1.1rem; font-weight:800; color:#58a6ff; text-decoration:none; display:block; margin-bottom:5px; }
+.repo-desc { font-size:.9rem; color:#8b949e; margin-bottom:10px; }
+.repo-meta { font-size:.75rem; color:#f0883e; font-weight:700; }
+.tag { display:inline-block; background:#1f2d3d; color:#58a6ff; font-size:.7rem; padding:2px 8px; border-radius:10px; margin-right:5px; }
+.analysis-section { margin-top:3rem; border-top:2px solid var(--border); padding-top:2rem; }
+.analysis-title { color:var(--primary); font-size:1rem; font-weight:800; margin-bottom:1rem; text-transform:uppercase; }
+.analysis-content { font-size:.95rem; line-height:1.8; color:#aaa; }
+.weekly-row { background:var(--card-bg); border:1px solid var(--border); border-radius:6px; padding:.7rem .9rem; margin-bottom:8px; font-size:.85rem; }
+.weekly-name { color:#58a6ff; text-decoration:none; font-weight:700; } .weekly-stars { color:#f0883e; font-weight:700; margin-left:8px; } .weekly-note { color:#8b949e; font-size:.75rem; margin-top:2px; }
+.monthly-section { margin-top:2rem; border-top:1px solid var(--border); padding-top:1.5rem; }
+.monthly-title { color:#f0883e; font-size:.9rem; font-weight:800; margin-bottom:.8rem; text-transform:uppercase; }
+.monthly-grid { display:grid; grid-template-columns:1fr 1fr; gap:.8rem; }
+.monthly-item { background:var(--card-bg); padding:.8rem; border-radius:6px; border:1px solid var(--border); font-size:.8rem; }
+.monthly-item .stars { color:#f0883e; font-weight:700; }
+.archives-link { margin-top:2rem; text-align:center; } .archives-link a { color:#58a6ff; font-size:.85rem; }
+footer { text-align:center; color:#444; font-size:.75rem; margin-top:5rem; }
+.fresh-badge { background:#3fb950; color:#0d1117; font-size:.6rem; padding:1px 6px; border-radius:8px; font-weight:800; margin-left:5px; }
+.fire-badge { background:#ff6b35; color:#fff; font-size:.6rem; padding:1px 6px; border-radius:8px; font-weight:800; margin-left:5px; }
+.warn-badge { background:#f85149; color:#fff; font-size:.6rem; padding:1px 6px; border-radius:8px; font-weight:800; margin-left:5px; }
+@media (max-width:520px) { .summary-strip { grid-template-columns:repeat(2,1fr); } .monthly-grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body><div class="container">
+<header><h1>TECH SCOUTING</h1><div style="font-size:.75rem;color:#666;">v52.1130.1200 | 2026-11-30 12:00 (CST) · #155 · W48 週一</div></header>
+<div class="summary-strip">
+<div class="stat"><div class="num">+1,221</div><div class="lab">BugHunter 十一連冠（減速 10.7%）</div></div>
+<div class="stat"><div class="num">+6,083</div><div class="lab">10 檔可比核心單日快照差</div></div>
+<div class="stat"><div class="num">5,695</div><div class="lab">技能王座差距（微擴 31）</div></div>
+<div class="stat"><div class="num">+2,413</div><div class="lab">VIctory-NVIDIA 分支續航（減速）</div></div>
+</div>
+
+<div class="section-title">📊 核心艦隊對照（11/29 → 11/30；10 檔全數可比 +6,083⭐）</div>
+<div class="weekly-row"><a href="https://github.com/stablyai/orca" class="weekly-name">stablyai/orca</a><span class="weekly-stars">143,914 → 145,583（+1,669／+1.16%）</span><div class="weekly-note">絕對增量王，較昨 +1,223 加速 36.5%。 · TypeScript</div></div>
+<div class="weekly-row"><a href="https://github.com/ccch1mneyyy/dsh-Go" class="weekly-name">ccch1mneyyy/dsh-Go</a><span class="weekly-stars">34,041 → 34,691（+650／+1.91%）</span><div class="weekly-note">增速居艦隊第三；第三方 Dart 用戶端，非 deepseek 官方。 · Dart</div></div>
+<div class="weekly-row"><a href="https://github.com/mattpocock/skills" class="weekly-name">mattpocock/skills</a><span class="weekly-stars">334,900 → 335,707（+807／+0.24%）</span><div class="weekly-note">技能王座；差距由 5,664 微幅擴大到 5,695。 · Shell</div></div>
+<div class="weekly-row"><a href="https://github.com/obra/superpowers" class="weekly-name">obra/superpowers</a><span class="weekly-stars">329,236 → 330,012（+776／+0.24%）</span><div class="weekly-note">官方 +826/d，略高於昨 +819。 · Shell</div></div>
+<div class="weekly-row"><a href="https://github.com/storytold/craft-anything" class="weekly-name">storytold/craft-anything</a><span class="weekly-stars">45,279 → 45,818（+539／+1.19%）</span><div class="weekly-note">增速平穩，較昨 +511 微幅回升。 · Rust</div></div>
+<div class="monthly-section"><div class="monthly-title">其餘 5 檔（11/29→11/30 快照差）</div><div class="monthly-grid">
+<div class="monthly-item">anthropics/skills<span class="stars"> 201,995 → 202,411（+416）</span></div>
+<div class="monthly-item">deepseek-ai/deepseek-harness<span class="stars"> 288,479 → 288,877（+398）</span></div>
+<div class="monthly-item">Graphify-Labs/graphify<span class="stars"> 154,667 → 155,065（+398）</span></div>
+<div class="monthly-item">tt-a1i/archify<span class="stars"> 101,269 → 101,514（+245）</span></div>
+<div class="monthly-item">JuliusBrussee/caveman<span class="stars"> 123,557 → 123,742（+185）</span></div>
+<div class="monthly-item">對照<span class="stars"> 昨日 10 檔合計 +5,374⭐，今日 +6,083（+13.2%）</span>；官方 stars today 為不同窗口，不相加。</div>
+</div></div>
+
+<div class="section-title">📈 GitHub 官方今日 Trending（2026-11-30 12:00 CST 抓取，16 檔）</div>
+<div class="weekly-row"><a href="https://github.com/elementalsouls/Claude-BugHunter" class="weekly-name">elementalsouls/Claude-BugHunter</a><span class="weekly-stars">⭐ 28,803 · +1,221/d</span><div class="weekly-note">十一連冠，較昨 +1,367（+0.0%）；快照 +1,324（+4.82%）。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/obra/superpowers" class="weekly-name">obra/superpowers</a><span class="weekly-stars">⭐ 330,012 · +826/d</span><div class="weekly-note">較昨 +819 微幅回升 0.9%。 · Shell</div></div>
+<div class="weekly-row"><a href="https://github.com/mjmirza/app-store-compliance" class="weekly-name">mjmirza/app-store-compliance</a><span class="weekly-stars">⭐ 9,259 · +715/d</span><div class="weekly-note">較昨 +908（-21.3%）；快照 +556（+6.39%）。 · Shell</div></div>
+<div class="weekly-row"><a href="https://github.com/firecrawl/firecrawl" class="weekly-name">firecrawl/firecrawl</a><span class="weekly-stars">⭐ 213,089 · +655/d</span><div class="weekly-note">較昨 +717 減速 8.6%。 · TypeScript</div></div>
+<div class="weekly-row"><a href="https://github.com/HKUDS/CLI-Anything" class="weekly-name">HKUDS/CLI-Anything</a><span class="weekly-stars">⭐ 68,313 · +622/d</span><div class="weekly-note">較昨 +561 加速 10.9%。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/XiaoYouChR/Ghost-Downloader-3" class="weekly-name">XiaoYouChR/Ghost-Downloader-3</a><span class="weekly-stars">⭐ 21,277 · +614/d</span><div class="weekly-note">較昨 +654 減速 6.1%。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/zhouxiaoka/autoclip" class="weekly-name">zhouxiaoka/autoclip</a><span class="weekly-stars">⭐ 18,807 · +557/d</span><div class="weekly-note">較昨 +513 加速 8.6%。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/mvanhorn/last30days-skill" class="weekly-name">mvanhorn/last30days-skill</a><span class="weekly-stars">⭐ 77,615 · +552/d</span><div class="weekly-note">較昨 +513 加速 7.6%；週榜 +4,898。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/cathrynlavery/diagram-design" class="weekly-name">cathrynlavery/diagram-design</a><span class="weekly-stars">⭐ 75,606 · +530/d</span><div class="weekly-note">較昨 +495 加速 7.1%。 · HTML</div></div>
+<div class="weekly-row"><a href="https://github.com/toeverything/AFFiNE" class="weekly-name">toeverything/AFFiNE</a><span class="weekly-stars">⭐ 80,437 · +458/d</span><div class="weekly-note">較昨 +498 減速 8.0%。 · TypeScript</div></div>
+<div class="weekly-row"><a href="https://github.com/jingyaogong/minimind" class="weekly-name">jingyaogong/minimind</a><span class="weekly-stars">⭐ 73,108 · +353/d</span><div class="weekly-note">較昨 +395 減速 10.6%。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/google-labs-code/stitch-skills" class="weekly-name">google-labs-code/stitch-skills</a><span class="weekly-stars">⭐ 14,418 · +332/d</span><div class="weekly-note">較昨 +293 加速 13.3%。 · TypeScript</div></div>
+<div class="weekly-row"><a href="https://github.com/Tracer-Cloud/opensre" class="weekly-name">Tracer-Cloud/opensre</a><span class="weekly-stars">⭐ 16,753 · +309/d</span><div class="weekly-note">CI/CD 可靠性 agent，較昨 +272 加速 13.6%。 · Python</div></div>
+<div class="weekly-row"><a href="https://github.com/cursor/plugins" class="weekly-name">cursor/plugins</a><span class="weekly-stars">⭐ 20,424 · +175/d</span><div class="weekly-note">外掛規範與官方外掛，較昨 +215 減速 18.6%。 · TypeScript</div></div>
+<div class="weekly-row"><a href="https://github.com/openvinotoolkit/openvino" class="weekly-name">openvinotoolkit/openvino</a><span class="weekly-stars">⭐ 13,184 · +101/d</span><div class="weekly-note">本地推論部署工具鏈，較昨 +113 減速 10.6%。 · C++</div></div>
+<div class="weekly-row"><a href="https://github.com/nginx/nginx" class="weekly-name">nginx/nginx</a><span class="weekly-stars">⭐ 33,892 · +94/d</span><div class="weekly-note">基礎設施老將留榜，較昨 +135 減速 30.4%。 · C</div></div>
+
+<div class="section-title">🗓️ GitHub 官方週榜（2026-11-30 12:00 CST，15 檔）</div>
+<div class="weekly-row"><a href="https://github.com/mvanhorn/last30days-skill" class="weekly-name">mvanhorn/last30days-skill</a><span class="weekly-stars">⭐ 77,615 · +4,898/週</span><div class="weekly-note">較昨 4,898（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/kajisho5/ffmpeg-skill" class="weekly-name">kajisho5/ffmpeg-skill</a><span class="weekly-stars">⭐ 12,730 · +3,016/週</span><div class="weekly-note">較昨 3,016（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/google-labs-code/stitch-skills" class="weekly-name">google-labs-code/stitch-skills</a><span class="weekly-stars">⭐ 14,418 · +2,387/週</span><div class="weekly-note">較昨 2,387（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/n8n-io/nod" class="weekly-name">n8n-io/nod</a><span class="weekly-stars">⭐ 5,305 · +2,065/週</span><div class="weekly-note">較昨 2,065（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/alibaba/open-code-review" class="weekly-name">alibaba/open-code-review</a><span class="weekly-stars">⭐ 57,286 · +1,958/週</span><div class="weekly-note">較昨 1,958（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/meta/astryx" class="weekly-name">meta/astryx</a><span class="weekly-stars">⭐ 33,914 · +1,803/週</span><div class="weekly-note">較昨 1,803（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/GoogleChrome/modern-web-guidance-src" class="weekly-name">GoogleChrome/modern-web-guidance-src</a><span class="weekly-stars">⭐ 11,806 · +1,662/週</span><div class="weekly-note">較昨 1,662（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/obsidianmd/obsidian-skills" class="weekly-name">obsidianmd/obsidian-skills</a><span class="weekly-stars">⭐ 55,102 · +1,465/週</span><div class="weekly-note">較昨 1,465（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/backnotprop/plannotator" class="weekly-name">backnotprop/plannotator</a><span class="weekly-stars">⭐ 15,720 · +1,370/週</span><div class="weekly-note">較昨 1,370（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/tradermonty/claude-trading-skills" class="weekly-name">tradermonty/claude-trading-skills</a><span class="weekly-stars">⭐ 9,095 · +1,220/週</span><div class="weekly-note">較昨 1,220（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/we-promise/sure" class="weekly-name">we-promise/sure</a><span class="weekly-stars">⭐ 18,472 · +1,190/週</span><div class="weekly-note">較昨 1,190（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/dream-num/univer" class="weekly-name">dream-num/univer</a><span class="weekly-stars">⭐ 32,168 · +1,068/週</span><div class="weekly-note">較昨 1,068（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" class="weekly-name">ChromeDevTools/chrome-devtools-mcp</a><span class="weekly-stars">⭐ 59,853 · +1,061/週</span><div class="weekly-note">較昨 1,061（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/ag-ui-protocol/ag-ui" class="weekly-name">ag-ui-protocol/ag-ui</a><span class="weekly-stars">⭐ 22,179 · +1,035/週</span><div class="weekly-note">較昨 1,035（+0.0%）。</div></div>
+<div class="weekly-row"><a href="https://github.com/pookjw/HermesEnabler" class="weekly-name">pookjw/HermesEnabler</a><span class="weekly-stars">⭐ 2,642 · +251/週</span><div class="weekly-note">較昨 251（+0.0%）。</div></div>
+
+<div class="section-title">🌱 新爆點：硬體分支減速、跨域純彙編與 agent 工具合約續航</div>
+<div class="trending-card"><a href="https://github.com/trustno1-coder/VIctory-NVIDIA" class="repo-name">trustno1-coder/VIctory-NVIDIA <span class="fire-badge">+2,413／+33.36%</span></a><p class="repo-desc">7,234→9,647⭐，仍為增速王，但較昨 +3,424／+89.87% 明顯減速；硬體最佳化主導權延續。</p><div class="repo-meta"><span class="tag">Rust · created 2026-11-25</span></div></div>
+<div class="trending-card"><a href="https://github.com/ProjectLeonida/mandy" class="repo-name">ProjectLeonida/mandy <span class="tag">+269／+8.14%</span></a><p class="repo-desc">3,306→3,575⭐；ScarlettPort +139（+8.69%）、portwatch-vi +355（+4.82%）同步降溫。</p><div class="repo-meta"><span class="tag">Python</span></div></div>
+<div class="trending-card"><a href="https://github.com/Marvisak/VIctory" class="repo-name">Marvisak/VIctory <span class="tag">主線停滯</span></a><p class="repo-desc">14,184→14,431⭐（+247／+1.74%）；victory-fork 僅 +11（+0.32%）。</p><div class="repo-meta"><span class="tag">Rust</span></div></div>
+<div class="trending-card"><a href="https://github.com/alesha-pro/llm.asm" class="repo-name">alesha-pro/llm.asm <span class="fire-badge">+701／+22.74%</span></a><p class="repo-desc">3,083→3,784⭐；12 KB Qwen3-0.6B 推論＋22 KB 裸機 OS，延續跨域爆點。</p><div class="repo-meta"><span class="tag">Python</span></div></div>
+<div class="trending-card"><a href="https://github.com/nexu-io/opengame" class="repo-name">nexu-io/opengame <span class="fire-badge">+690／+22.75%</span></a><p class="repo-desc">3,033→3,723⭐；DeadInternetStudios/100x-engineer-skill 1,850→2,406（+30.05%）。</p><div class="repo-meta"><span class="tag">TypeScript</span></div></div>
+<div class="trending-card"><a href="https://github.com/kajisho5/ffmpeg-skill" class="repo-name">kajisho5/ffmpeg-skill <span class="fresh-badge">週榜增速第一</span></a><p class="repo-desc">12,730⭐／+3,016 每週（較昨 -1.6%）；42 工具＋機器可讀合約＋MCP，工具合約路線仍居週榜之首。</p><div class="repo-meta"><span class="tag">Python</span></div></div>
+<div class="trending-card"><a href="https://github.com/n8n-io/nod" class="repo-name">n8n-io/nod <span class="fresh-badge">週榜逆勢加速</span></a><p class="repo-desc">5,305⭐／+2,065 每週（+21.8%）；obsidianmd/obsidian-skills +1,465（+24.3%）為另兩個加速訊號。</p><div class="repo-meta"><span class="tag">TypeScript</span></div></div>
+
+<div class="section-title">⚠️ 風險雷達與資料紀律</div>
+<div class="weekly-row"><span class="warn-badge">口徑</span><span class="weekly-note">本期 10 檔核心均有 11/29 逐檔 REST API 基準，快照差合計 +6,083⭐；官方 stars today 為不同窗口，不相加。</span></div>
+<div class="weekly-row"><span class="warn-badge">異常</span><span class="weekly-note">11/27 建立的 windows-* 模板化工具群擴增至 10 檔以上（1,239～1,859⭐），疑似協調衝星；不列入核心艦隊。另 gary23w/f-ck_data_brokers（2,117⭐，11/26 建立）亦為新進高星。</span></div>
+<div class="weekly-row"><span class="warn-badge">路徑</span><span class="weekly-note">排程指定的 tao-of-coding/references/superpowers/tech-scouting-hub/SKILL.md 仍不存在（markdown 亦不能以 node 執行）；本期以 GitHub Trending＋REST API＋Search 完成同等掃描。</span></div>
+<div class="weekly-row"><span class="warn-badge">仿冒</span><span class="weekly-note">morluto/rea 483,570⭐ 仍附仿冒警告；ccch1mneyyy/dsh-Go 非 deepseek 官方；GTA6 相關分支授權與來源仍需逐檔查證。</span></div>
+<div class="weekly-row"><span class="warn-badge">斷鏈</span><span class="weekly-note">Belobug/VIctory-Belobug-AMD 與 avatarmanz/VIctory-7900XTX 延續 404；ubiquitarianism/leonida 仍重定向為 ProjectLeonida/mandy。</span></div>
+
+<div class="analysis-section"><div class="analysis-title">今日技術獵頭深度規訓（Scouting Insight）</div><div class="analysis-content">
+<p><strong>1. 明星高原化確認，但快照仍微升。</strong> Claude-BugHunter +1,221/d 十一連冠，較昨 -10.7%；快照 +1,324（+4.82%）略高於昨日 +1,215，屬高檔震盪而非二次爆發。</p>
+<p><strong>2. 核心艦隊重新加速，orca 再奪增量王。</strong> 10 檔合計 +6,083⭐（較昨 +5,374 增加 13.2%）；orca +1,669（較昨 +36.5%）為主要貢獻。</p>
+<p><strong>3. 技能王座差距首次微擴。</strong> mattpocock/skills 335,707 對 superpowers 330,012，差距 5,695（昨 5,664）；雙方日增皆約 +0.24%，進入存量拉鋸。</p>
+<p><strong>4. GTA6 硬體分支接班但動能減半。</strong> VIctory-NVIDIA +2,413（+33.36%）仍遠高於主線 +247（+1.74%），但較昨 +3,424／+89.87% 已明顯降溫；portwatch +355、mandy +269、ScarlettPort +139 同步放慢。</p>
+<p><strong>5. 週榜「agent 工具合約／可讀規範」維持主流但普遍鈍化。</strong> ffmpeg-skill +3,016/週（-1.6%）、last30days-skill +4,898（-2.9%）、stitch-skills +2,387（-7.7%）；逆勢加速者為 n8n-io/nod +2,065（+21.8%）與 obsidian-skills +1,465（+24.3%）。跨域純彙編 llm.asm +701（+22.74%）與 opengame +690（+22.75%）仍為高成長新星。</p>
+</div></div>
+<div class="archives-link"><a href="index.html">📂 查看歷史存檔</a></div>
+<footer><p>Generated by TeleNexus Tech Scouting · v52.1130.1200 · #155</p><p>Data source: GitHub REST API + https://github.com/trending?since=daily／weekly + GitHub search（2026-11-30 12:00 CST）</p></footer>
+</div></body></html>

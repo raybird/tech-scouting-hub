@@ -37,7 +37,7 @@
                 const data = await response.json();
                 const list = document.getElementById('timeline-list');
                 // 顯示最近 100 筆，且最新日期在前
-                data.reverse().forEach(item => {
+                data.slice(0, 100).forEach(item => {
                     const div = document.createElement('div');
                     div.className = 'timeline-item';
                     div.innerHTML = `
