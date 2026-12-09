@@ -1,7 +1,7 @@
 {
-  "version": "v53.1204.1200",
-  "timestamp": "2026-12-04T12:00:00+08:00",
-  "summary": "GitHub 每日技術獵頭大會報（#156）。核心：AI Coding Agent 技能包商品化＋Agent 知識基礎設施雙主軸延續。Claude-BugHunter 日增 +1,422 累計 34,614 蟬聯榜首；firecrawl +966（216,377⭐）、obra/superpowers +904（332,352⭐）維持千星級日增量；HKUDS/CLI-Anything +585、cathrynlavery/diagram-design +759、zhouxiaoka/autoclip +694、XiaoYouChR/Ghost-Downloader-3 +833 本土開發者專案搶眼；cursor/plugins +290、google-labs-code/stitch-skills +490、ChromeDevTools/chrome-devtools-mcp 顯示 AI 程式設計工具外掛生態擴散。16 檔每日熱門日增合計約 +9,000⭐，趨勢穩健無明顯減速。",
+  "version": "v56.1208.1200",
+  "timestamp": "2026-12-08T12:00:00+08:00",
+  "summary": "GitHub 每日技術獵頭大會報（#159）。核心：MCP 伺服器生態擴散＋本地 LLM 推理／多模態模型雙主軸。figma/mcp-server-guide 單日暴增 +2,154 登榜首；mattpocock/skills（+1,432）累計 34.2 萬星穩坐 Agent 技能包王座；unslothai/unsloth（+943）、ggml-org/llama.cpp（+512）、Niko1221/Strata（+428）反映本地 LLM 一鍵推理與消費級硬件部署需求高漲；Infisical/infisical（+617）、cursor/plugins（+389）、chrome-devtools-mcp（+295）顯示 AI Agent 安全與開發工具整合層持續擴散。14 檔每日熱門日增合計約 +7,800⭐，趨勢穩健。",
   "trending": {
     "global_new": [
       "trustno1-coder/VIctory-NVIDIA",
@@ -338,7 +338,6 @@
     "tech-scouting-hub-git stream v52/#155 與 v53/#156 產出未 commit，版控債待清；8 檔 archive untracked（11/20–11/30）。"
   ],
   "sources": [
-    "https://github.com/trending?since=daily（2026-12-04 12:00 CST）",
-    "https://github.com/trending?since=weekly（2026-12-04 12:00 CST）"
+    "https://github.com/trending?since=daily（2026-12-08 12:00 CST）"
   ]
 }
