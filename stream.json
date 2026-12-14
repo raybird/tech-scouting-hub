@@ -1,7 +1,7 @@
 {
-  "version": "v56.1208.1200",
-  "timestamp": "2026-12-08T12:00:00+08:00",
-  "summary": "GitHub 每日技術獵頭大會報（#159）。核心：MCP 伺服器生態擴散＋本地 LLM 推理／多模態模型雙主軸。figma/mcp-server-guide 單日暴增 +2,154 登榜首；mattpocock/skills（+1,432）累計 34.2 萬星穩坐 Agent 技能包王座；unslothai/unsloth（+943）、ggml-org/llama.cpp（+512）、Niko1221/Strata（+428）反映本地 LLM 一鍵推理與消費級硬件部署需求高漲；Infisical/infisical（+617）、cursor/plugins（+389）、chrome-devtools-mcp（+295）顯示 AI Agent 安全與開發工具整合層持續擴散。14 檔每日熱門日增合計約 +7,800⭐，趨勢穩健。",
+  "version": "v60.1214.1200",
+  "timestamp": "2026-12-14T12:00:00+08:00",
+  "summary": "GitHub 每日技術獵頭大會報（#163）。核心：AI Coding Agent 技能包與 Agent 安全/審計雙主軸領先。mksglu/context-mode（+1,059⭐/日、累計 3.9 萬）佔日榜第 1；DietrichGebert/ponytail（+1,316⭐/日、累計 21.2 萬）為日增王；cloudflare/security-audit-skill（+820⭐/日）Agent 安全細分發熱。技能王座：mattpocock/skills 346,484⭐ vs obra/superpowers 337,413⭐，差距 9,071⭐；NousResearch/hermes-agent 271,749⭐（+576⭐/日）擠入 Trending 第 8。12 檔每日熱門日增合計約 +6,400⭐，趨勢偏強。",
   "trending": {
     "global_new": [
       "trustno1-coder/VIctory-NVIDIA",
@@ -39,15 +39,13 @@
     ]
   },
   "trends": [
-    "口徑：16 檔每日熱門 2026-12-04 GitHub Trending 快照，官方 stars today 為 24 小時窗口。",
-    "明星穩居高檔：Claude-BugHunter +1,422/d 續登榜首，累計 34,614⭐；firecrawl +966（216,377⭐）、obra/superpowers +904（332,352⭐）維持千星級日增量。",
-    "Agent 技能包商品化延續：Claude-BugHunter（+1,422）、stitch-skills（+490）、claude-trading-skills（週榜 +1,089）圍繞 Claude Code/Cursor/Copilot 持續發熱。",
-    "知識基礎設施擴散：firecrawl（+966）、mvanhorn/last30days-skill（+689）、obsidian-skills（週榜 +2,175）顯示 Agent 對 Web 知識擷取與個人知識庫連接需求高漲。",
-    "AI 程式設計工具外掛擴散：cursor/plugins（+290）、ChromeDevTools/chrome-devtools-mcp（週榜 +933）、meta/astryx（週榜 +1,409）、ag-ui（+753）顯示 Agent 與開發工具介面協議與整合層快速成形。",
-    "本土開發者崛起：HKUDS/CLI-Anything（+585）、Ghost-Downloader-3（+833）、autoclip（+694）、diagram-design（+759）等中文語系專案日增量搶眼。",
-    "低門檻 LLM 訓練持續發燒：jingyaogong/minimind（+513，「兩小時訓練 64M 模型」）反映小型模型訓練民主化趨勢未減。",
-    "週榜新強項：backnotprop/plannotator（+1,153、週榜冠軍）、n8n-io/nod（+2,652）、GoogleChrome/modern-web-guidance-src（+1,319）、alibaba/open-code-review（+1,511）顯示 Agent 工作審核與網頁規範領域活躍。",
-    "風險：windows-* 模板化工具群疑似協調衝星；morluto/rea 仍附仿冒警告；tech-scouting-hub-git stream v52/#155 仍未 commit，版控債待清。"
+    "口徑：12 檔每日熱門 2026-12-14 GitHub Trending 快照，官方 stars today 為 24 小時窗口（由 browser 擷取 article.Box-row）。",
+    "Agent 技能包雙主軸：mksglu/context-mode（+1,059⭐/日）精簡 Coding Agent 上下文；cloudflare/security-audit-skill（+820⭐/日）多階段安全審計，Agent 安全細分發熱。",
+    "少碼/自動化 Agent 爆紅：DietrichGebert/ponytail（+1,316⭐/日、累計 21.2 萬）「最少程式碼的資深開發者」概念，開發者對低碼自動化需求高漲。",
+    "技能王座穩守：mattpocock/skills 346,484⭐ vs obra/superpowers 337,413⭐，差距 9,071⭐；anthropics/skills 207,818⭐、deepseek-ai/deepseek-harness 294,581⭐穩居前列。",
+    "NousResearch/hermes-agent 累計 271,749⭐，今日 +576⭐，擠入 Trending 日榜第 8，TeleNexus 生態相關 Agent 持續獲得關注。",
+    "新增熱門倉庫（建立於 12/01 後）：wrong-nebula/sculta（Rust，23,995⭐，AI Agent 3D 建模引擎）、larpcity/larp（HLSL，16,775⭐）、tiann/iDroid（C++，11,768⭐，Linux 上運行 iOS 生態）、HKUDS/Game-Anything（JavaScript，7,109⭐）。",
+    "風險：twobirdsfly/Hentai-Park（+1,646⭐/日）為非技術類爆點，列入風險觀察不納入核心艦隊；windows-* 模板化工具群疑似協調衝星；morluto/rea 仍附仿冒警告；tech-scouting-hub-git stream v52–v59（#155–#162）累積未 commit，本次 v60 需隨報告一併提交。"
   ],
   "monthly": {
     "title": "核心艦隊對照（2026-11-30；10 檔 11/29→11/30 快照差 +6,083）",
@@ -118,84 +116,54 @@
   },
   "trending_daily": [
     {
-      "repo": "elementalsouls/Claude-BugHunter",
-      "stars": 34614,
-      "today": 1422
+      "repo": "DietrichGebert/ponytail",
+      "stars": 212236,
+      "today": 1316
     },
     {
-      "repo": "obra/superpowers",
-      "stars": 332352,
-      "today": 904
+      "repo": "twobirdsfly/Hentai-Park",
+      "stars": 12328,
+      "today": 1646
     },
     {
-      "repo": "HKUDS/CLI-Anything",
-      "stars": 70647,
-      "today": 585
+      "repo": "mksglu/context-mode",
+      "stars": 39312,
+      "today": 1059
     },
     {
-      "repo": "jingyaogong/minimind",
-      "stars": 75367,
-      "today": 513
+      "repo": "cloudflare/security-audit-skill",
+      "stars": 87158,
+      "today": 820
     },
     {
-      "repo": "cursor/plugins",
-      "stars": 21423,
-      "today": 290
+      "repo": "koala73/worldmonitor",
+      "stars": 94311,
+      "today": 604
     },
     {
-      "repo": "firecrawl/firecrawl",
-      "stars": 216377,
-      "today": 966
+      "repo": "NousResearch/hermes-agent",
+      "stars": 271749,
+      "today": 576
     },
     {
-      "repo": "nginx/nginx",
-      "stars": 34372,
-      "today": 119
+      "repo": "KeygraphHQ/shannon",
+      "stars": 53528,
+      "today": 83
     },
     {
-      "repo": "openvinotoolkit/openvino",
-      "stars": 13763,
-      "today": 126
+      "repo": "AlexsJones/llmfit",
+      "stars": 40300,
+      "today": 202
     },
     {
-      "repo": "cathrynlavery/diagram-design",
-      "stars": 78675,
-      "today": 759
+      "repo": "shiyu-coder/Kronos",
+      "stars": 49135,
+      "today": 67
     },
     {
-      "repo": "mvanhorn/last30days-skill",
-      "stars": 80321,
-      "today": 689
-    },
-    {
-      "repo": "google-labs-code/stitch-skills",
-      "stars": 16203,
-      "today": 490
-    },
-    {
-      "repo": "mjmirza/app-store-compliance",
-      "stars": 11010,
-      "today": 402
-    },
-    {
-      "repo": "Tracer-Cloud/opensre",
-      "stars": 18071,
-      "today": 365
-    },
-    {
-      "repo": "toeverything/AFFiNE",
-      "stars": 82203,
-      "today": 446
-    },
-    {
-      "repo": "XiaoYouChR/Ghost-Downloader-3",
-      "stars": 24382,
-      "today": 833
-    },
-    {
-      "repo": "zhouxiaoka/autoclip",
-      "stars": 21692,
-      "today": 694
+      "repo": "MervinPraison/PraisonAI",
+      "stars": 10352,
+      "today": 31
     }
   ],
   "emerging": [
@@ -338,6 +306,8 @@
     "tech-scouting-hub-git stream v52/#155 與 v53/#156 產出未 commit，版控債待清；8 檔 archive untracked（11/20–11/30）。"
   ],
   "sources": [
-    "https://github.com/trending?since=daily（2026-12-08 12:00 CST）"
+    "https://github.com/trending?since=daily（2026-12-14 12:00 CST，browser 擷取）",
+    "https://api.github.com/repos/{owner}/{repo}（核心艦隊即時星數，2026-12-14）",
+    "https://api.github.com/search/repositories?q=created:>2026-12-01&sort=stars&order=desc（新增熱門倉庫）"
   ]
 }
