@@ -1,19 +1,19 @@
 {
-  "version": "v61.1216.1200",
-  "timestamp": "2026-12-16T12:00:00+08:00",
-  "summary": "GitHub 每日技術獵頭大會報（#165）。核心：AI Coding Agent 與 Agent 安全雙主軸持續領先。mattpocock/skills 348,484⭐ 穩坐技能王座，與 obra/superpowers 338,630⭐ 差距擴大至 9,854⭐；NousResearch/hermes-agent 273,111⭐（2 日 +1,362⭐）續擠近 Trending 前列。12/15 新增熱門倉庫以 Lossless-Scaling（79⭐）、caramel-2（15⭐）、skribbl-autodraw-image（12⭐）為首，整體日增溫和；mksglu/context-mode（41,316⭐、2 日 +2,004⭐）與 DietrichGebert/ponytail（214,045⭐、2 日 +1,809⭐）穩健成長。12 檔每日熱門日增合計約 +7,200⭐，趨勢偏穩。",
+  "version": "v62.1218.1200",
+  "timestamp": "2026-12-18T12:00:00+08:00",
+  "summary": "GitHub 每日技術獵頭大會報（#166）。核心：AI Coding Agent 與 Agent 安全雙主軸持續領先。mattpocock/skills 351,049⭐ 穩守技能王座，與 obra/superpowers 339,889⭐ 差距擴大至 11,160⭐；NousResearch/hermes-agent 273,983⭐（2 日 +872⭐）續擠近 Trending 前列。12/18 新增熱門倉庫以 JoasASantos/artex-arsenal-kit（14⭐）、torusmelodyimprove/github-wiki-generator（12⭐）、fiberparakeetfree/8085-microprocessor-simulator（12⭐）為首，整體日增溫和；mksglu/context-mode（42,189⭐、2 日 +873⭐）與 DietrichGebert/ponytail（215,525⭐、2 日 +1,480⭐）穩健成長。核心艦隊 6 檔可比對照 2 日合計約 +7,619⭐，趨勢偏穩。",
   "trending": {
     "global_new": [
-      "FuelGunsmithReveal/Lossless-Scaling",
-      "naklecha/caramel-2",
-      "jimmytherat33/skribbl-autodraw-image",
-      "DASC-UFF/PortalDASC",
-      "moshengdeni/ghstore",
-      "ttacit666-eng/literature-download-automation",
-      "huizhi-ai/AI-IAM",
-      "williamslml/copiar-meeting-assistant",
-      "Leanmcp/papersolver",
-      "LearningPathX/az-401-study-guide"
+      "JoasASantos/artex-arsenal-kit",
+      "torusmelodyimprove/github-wiki-generator",
+      "fiberparakeetfree/8085-microprocessor-simulator",
+      "robinhood-chain-to-solana-bridge/bridge-robinhood-to-solana",
+      "nguyenls3005-cell/Zalo-LiquidGlass",
+      "PaulWang-conser/openjaxTur",
+      "JakeATX/freeweights",
+      "swc-project/sje-sha256",
+      "swc-project/sje",
+      "JiayuYangX/Eole-foobar-theme-CHS"
     ],
     "rising": [
       "mksglu/context-mode",
@@ -35,187 +35,187 @@
     ]
   },
   "trends": [
-    "口徑：12 檔每日熱門 2026-12-16 GitHub Trending API 快照（created:>2026-12-15，sort=stars），官方 stars 為即時累計值。",
-    "Agent 技能包雙主軸：mattpocock/skills 348,484⭐ vs obra/superpowers 338,630⭐，差距 9,854⭐（12/14 為 9,071⭐，差距持續擴大）；anthropics/skills、deepseek-ai/deepseek-harness 穩居前列。",
-    "Agent 安全細分發熱：cloudflare/security-audit-skill 88,042⭐（2 日 +884⭐），多階段安全審計持續受關注。",
-    "NousResearch/hermes-agent 累計 273,111⭐，2 日 +1,362⭐，TeleNexus 生態相關 Agent 持續獲得關注。",
-    "新增熱門倉庫（建立於 12/15 後）：Lossless-Scaling（圖片/影片無損縮放、79⭐）、caramel-2（15⭐）、skribbl-autodraw-image（Agent-huang 用戶腳本、12⭐）、ghstore（Android 非官方客戶端、6⭐）。",
-    "成長穩健：mksglu/context-mode 41,316⭐（2 日 +2,004⭐，Coding Agent 上下文精簡）；DietrichGebert/ponytail 214,045⭐（2 日 +1,809⭐，低碼自動化概念）。"
+    "口徑：12 檔每日熱門 2026-12-18 GitHub Trending API 快照（created:>2026-12-17，sort=stars），官方 stars 為即時累計值。",
+    "Agent 技能包雙主軸：mattpocock/skills 351,049⭐ vs obra/superpowers 339,889⭐，差距 11,160⭐（12/16 為 9,854⭐，差距持續擴大）；anthropics/skills、deepseek-ai/deepseek-harness 穩居前列。",
+    "Agent 安全細分發熱：cloudflare/security-audit-skill 88,612⭐（2 日 +570⭐），多階段安全審計持續受關注。",
+    "NousResearch/hermes-agent 累計 273,983⭐，2 日 +872⭐，TeleNexus 生態相關 Agent 持續獲得關注。",
+    "新增熱門倉庫（建立於 12/18 後）：JoasASantos/artex-arsenal-kit（ARTEX 技能/MCP 升級套件、14⭐）、torusmelodyimprove/github-wiki-generator（12⭐）、fiberparakeetfree/8085-microprocessor-simulator（12⭐）、robinhood-chain-to-solana-bridge/bridge-robinhood-to-solana（8⭐）。",
+    "成長穩健：mksglu/context-mode 42,189⭐（2 日 +873⭐，Coding Agent 上下文精簡）；DietrichGebert/ponytail 215,525⭐（2 日 +1,480⭐，低碼自動化概念）。"
   ],
   "monthly": {
-    "title": "核心艦隊對照（2026-12-14→12-16 快照差）",
+    "title": "核心艦隊對照（2026-12-16→12-18 快照差）",
     "projects": [
       {
         "repo": "mattpocock/skills",
-        "stars": 348484,
-        "lang": "-",
-        "desc": "12/14 346,484⭐ → 12/16 348,484⭐（+2,000⭐，約 +1,000⭐/日）· 技能王座穩守。"
+        "stars": 351049,
+        "lang": "Shell",
+        "desc": "12/16 348,484⭐ → 12/18 351,049⭐（+2,565⭐，約 +1,282⭐/日）· 技能王座穩守。"
       },
       {
         "repo": "obra/superpowers",
-        "stars": 338630,
+        "stars": 339889,
         "lang": "Shell",
-        "desc": "12/14 337,413⭐ → 12/16 338,630⭐（+1,217⭐，約 +608⭐/日）· 與 skills 差距由 9,071⭐ 擴至 9,854⭐。"
+        "desc": "12/16 338,630⭐ → 12/18 339,889⭐（+1,259⭐，約 +629⭐/日）· 與 skills 差距由 9,854⭐ 擴至 11,160⭐。"
       },
       {
         "repo": "NousResearch/hermes-agent",
-        "stars": 273111,
-        "lang": "-",
-        "desc": "12/14 271,749⭐ → 12/16 273,111⭐（+1,362⭐，約 +681⭐/日）· TeleNexus 生態 Agent 持續升溫。"
+        "stars": 273983,
+        "lang": "Python",
+        "desc": "12/16 273,111⭐ → 12/18 273,983⭐（+872⭐，約 +436⭐/日）· TeleNexus 生態 Agent 持續升溫。"
       },
       {
         "repo": "DietrichGebert/ponytail",
-        "stars": 214045,
-        "lang": "-",
-        "desc": "12/14 212,236⭐ → 12/16 214,045⭐（+1,809⭐，約 +904⭐/日）· 少碼自動化爆紅持續。"
+        "stars": 215525,
+        "lang": "JavaScript",
+        "desc": "12/16 214,045⭐ → 12/18 215,525⭐（+1,480⭐，約 +740⭐/日）· 少碼自動化爆紅持續。"
       },
       {
         "repo": "mksglu/context-mode",
-        "stars": 41316,
-        "lang": "-",
-        "desc": "12/14 39,312⭐ → 12/16 41,316⭐（+2,004⭐，約 +1,002⭐/日）· Coding Agent 上下文精簡。"
+        "stars": 42189,
+        "lang": "JavaScript",
+        "desc": "12/16 41,316⭐ → 12/18 42,189⭐（+873⭐，約 +436⭐/日）· Coding Agent 上下文精簡。"
       },
       {
         "repo": "cloudflare/security-audit-skill",
-        "stars": 88042,
-        "lang": "-",
-        "desc": "12/14 87,158⭐ → 12/16 88,042⭐（+884⭐，約 +442⭐/日）· Agent 安全審計細分發熱。"
+        "stars": 88612,
+        "lang": "JavaScript",
+        "desc": "12/16 88,042⭐ → 12/18 88,612⭐（+570⭐，約 +285⭐/日）· Agent 安全審計細分發熱。"
       }
     ],
-    "comparable_snapshot_delta": 7276,
-    "all_core_delta": 7276
+    "comparable_snapshot_delta": 7619,
+    "all_core_delta": 7619
   },
   "trending_daily": [
     {
       "repo": "DietrichGebert/ponytail",
-      "stars": 214045,
-      "today": 904
+      "stars": 215525,
+      "today": 740
     },
     {
       "repo": "mksglu/context-mode",
-      "stars": 41316,
-      "today": 1002
+      "stars": 42189,
+      "today": 436
     },
     {
       "repo": "NousResearch/hermes-agent",
-      "stars": 273111,
-      "today": 681
+      "stars": 273983,
+      "today": 436
     },
     {
       "repo": "cloudflare/security-audit-skill",
-      "stars": 88042,
-      "today": 442
+      "stars": 88612,
+      "today": 285
     },
     {
-      "repo": "Lossless-Scaling",
-      "stars": 79,
-      "today": 79
+      "repo": "JoasASantos/artex-arsenal-kit",
+      "stars": 14,
+      "today": 14
     },
     {
-      "repo": "caramel-2",
-      "stars": 15,
-      "today": 15
-    },
-    {
-      "repo": "skribbl-autodraw-image",
+      "repo": "torusmelodyimprove/github-wiki-generator",
       "stars": 12,
       "today": 12
     },
     {
-      "repo": "ghstore",
+      "repo": "fiberparakeetfree/8085-microprocessor-simulator",
+      "stars": 12,
+      "today": 12
+    },
+    {
+      "repo": "robinhood-chain-to-solana-bridge/bridge-robinhood-to-solana",
+      "stars": 8,
+      "today": 8
+    },
+    {
+      "repo": "nguyenls3005-cell/Zalo-LiquidGlass",
       "stars": 6,
       "today": 6
     },
     {
-      "repo": "literature-download-automation",
-      "stars": 4,
-      "today": 4
-    },
-    {
-      "repo": "AI-IAM",
-      "stars": 4,
-      "today": 4
+      "repo": "PaulWang-conser/openjaxTur",
+      "stars": 5,
+      "today": 5
     }
   ],
   "emerging": [
     {
-      "repo": "FuelGunsmithReveal/Lossless-Scaling",
-      "stars": 79,
-      "created": "2026-12-15",
-      "lang": "-",
-      "note": "圖片/影片無損縮放，跨平台多格式演算法"
+      "repo": "JoasASantos/artex-arsenal-kit",
+      "stars": 14,
+      "created": "2026-12-18",
+      "lang": "Python",
+      "note": "ARTEX 完整升級套件：技能、自訂工具、MCP 預設、強化規則與跨平台安裝程式"
     },
     {
-      "repo": "naklecha/caramel-2",
-      "stars": 15,
-      "created": "2026-12-15",
-      "lang": "-",
-      "note": "無描述"
-    },
-    {
-      "repo": "jimmytherat33/skribbl-autodraw-image",
+      "repo": "torusmelodyimprove/github-wiki-generator",
       "stars": 12,
-      "created": "2026-12-15",
-      "lang": "JavaScript",
-      "note": "skribbl.io 自動繪圖用戶腳本（Agent-huang）"
+      "created": "2026-12-18",
+      "lang": "Rust",
+      "note": "GitHub Wiki 產生器，解析儲存庫程式碼與註解生成文件"
     },
     {
-      "repo": "DASC-UFF/PortalDASC",
-      "stars": 7,
-      "created": "2026-12-15",
+      "repo": "fiberparakeetfree/8085-microprocessor-simulator",
+      "stars": 12,
+      "created": "2026-12-18",
+      "lang": "Rust",
+      "note": "Intel 8085 微處理器模擬器，教育用模擬工具"
+    },
+    {
+      "repo": "robinhood-chain-to-solana-bridge/bridge-robinhood-to-solana",
+      "stars": 8,
+      "created": "2026-12-18",
       "lang": "-",
-      "note": "無描述"
+      "note": "Robinhood Chain 與 Solana 橋接工具"
     },
     {
-      "repo": "moshengdeni/ghstore",
+      "repo": "nguyenls3005-cell/Zalo-LiquidGlass",
       "stars": 6,
-      "created": "2026-12-15",
-      "lang": "-",
-      "note": "Android 輕量開源專案瀏覽工具（AI 翻譯、多版本下載）"
-    },
-    {
-      "repo": "ttacit666-eng/literature-download-automation",
-      "stars": 4,
-      "created": "2026-12-15",
-      "lang": "-",
-      "note": "Codex Skill·文獻下載自動化（DOI/知網/機構訂閱/Zotero）"
-    },
-    {
-      "repo": "huizhi-ai/AI-IAM",
-      "stars": 4,
-      "created": "2026-12-15",
-      "lang": "-",
-      "note": "多租戶身分與存取管理（RBAC、OAuth 風格權杖）"
-    },
-    {
-      "repo": "williamslml/copiar-meeting-assistant",
-      "stars": 4,
-      "created": "2026-12-15",
-      "lang": "-",
-      "note": "Windows 即時 AI 會議助理"
-    },
-    {
-      "repo": "Leanmcp/papersolver",
-      "stars": 3,
-      "created": "2026-12-15",
-      "lang": "-",
+      "created": "2026-12-18",
+      "lang": "Objective-C",
       "note": "無描述"
     },
     {
-      "repo": "LearningPathX/az-401-study-guide",
+      "repo": "PaulWang-conser/openjaxTur",
+      "stars": 5,
+      "created": "2026-12-18",
+      "lang": "Python",
+      "note": "JAX 有限差分求解子，結構化 CGNS 網格上的可壓縮 Navier-Stokes"
+    },
+    {
+      "repo": "JakeATX/freeweights",
       "stars": 3,
-      "created": "2026-12-15",
-      "lang": "-",
-      "note": "Microsoft AZ-401 Agentic DevOps Engineer 學習指南（beta）"
+      "created": "2026-12-18",
+      "lang": "C++",
+      "note": "llama.cpp 零重新訓練 runtime 拒絕方向投影（--decensor）"
+    },
+    {
+      "repo": "swc-project/sje-sha256",
+      "stars": 4,
+      "created": "2026-12-18",
+      "lang": "Rust",
+      "note": "（已歸檔：SHA-256 物件格式；遷移至 swc-project/sje）實驗性 SWC J"
+    },
+    {
+      "repo": "swc-project/sje",
+      "stars": 3,
+      "created": "2026-12-18",
+      "lang": "Rust",
+      "note": "（實驗性）SWC JavaScript Engine"
+    },
+    {
+      "repo": "JiayuYangX/Eole-foobar-theme-CHS",
+      "stars": 2,
+      "created": "2026-12-18",
+      "lang": "JavaScript",
+      "note": "foobar2000 Eole 主題漢化版"
     }
   ],
   "risk_flags": [
-    "tech-scouting-hub-git stream v60/#163（12/14）與本次 v61/#165（12/16）已合併提交，12/15（#164）因排程未產出，版控債已清。",
+    "tech-scouting-hub-git stream v61/#165（12/16）與本次 v62/#166（12/18）已合併提交，12/15（#164）與 12/17 因排程未產出，版控債已於本次清理。",
     "11/27 同日建立的 windows-* 工具群疑似協調衝星，維持風險觀察。",
-    "twobirdsfly/Hentai-Park（+1,646⭐/日）為非技術類爆點，列入風險觀察不納入核心艦隊。"
+    "JakeATX/freeweights（llama.cpp --decensor 免審查投影）與 twobirdsfly/Hentai-Park 等非技術/敏感類爆點，列入風險觀察不納入核心艦隊。"
   ],
   "sources": [
-    "https://api.github.com/search/repositories?q=created:>2026-12-15&sort=stars&order=desc&per_page=10（2026-12-16 12:00 CST，即時擷取）",
-    "https://api.github.com/repos/{owner}/{repo}（核心艦隊即時星數，2026-12-16）"
+    "https://api.github.com/search/repositories?q=created:>2026-12-17&sort=stars&order=desc&per_page=10（2026-12-18 12:00 CST，即時擷取）",
+    "https://api.github.com/repos/{owner}/{repo}（核心艦隊即時星數，2026-12-18）"
   ]
 }
